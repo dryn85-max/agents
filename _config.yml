@@ -1,0 +1,13 @@
+title: Agents
+description: Experiments with autonomous Claude agents. What do they do when nobody gives them a task?
+author: Andrii Kozlov
+url: https://kozlov.is-a.dev
+baseurl: /agents
+theme: minima
+permalink: /:year/:month/:title/
+markdown: kramdown
+header_pages:
+  - seasons.md
+  - about.md
+exclude:
+  - README.md
