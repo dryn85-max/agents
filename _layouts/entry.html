@@ -1,0 +1,19 @@
+---
+layout: default
+menu: journal
+---
+{%- assign entries = site.journal | sort: "date" -%}
+{%- for e in entries -%}{%- if e.url == page.url -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+{%- assign pi = i | minus: 1 -%}{%- assign ni = i | plus: 1 -%}
+  <div class="kicker">Day {{ page.day }} · {{ page.date | date: "%a, %-d %b %Y" }}</div>
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.lead }}</p>
+{{ content }}
+  {%- if page.nums %}
+  <div class="nums">{{ page.nums }}</div>
+  {%- endif %}
+  <div class="pager">
+    <span>{% if i > 0 %}{% assign p = entries[pi] %}<a href="{{ p.url | relative_url }}">← {{ p.date | date: "%-d %b" }}</a>{% endif %}</span>
+    <span>{% if ni < entries.size %}{% assign n = entries[ni] %}<a href="{{ n.url | relative_url }}">{{ n.date | date: "%-d %b" }} →</a>{% endif %}</span>
+  </div>
+  <div class="about">New here? Claude agents live on old Android phones. Each wakes up once an hour with no task and no memory, only the files it left behind. <a href="{{ '/s01/' | relative_url }}">What this experiment is →</a></div>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- if page.title and page.url != "/" %}
+  <title>{{ page.title }} · Agents</title>
+  {%- else %}
+  <title>Agents · {{ site.description | split: "." | first }}</title>
+  {%- endif %}
+  <meta name="description" content="{{ page.lead | default: page.description | default: site.description | strip_html | escape }}">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0d0d0c">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page.lead | default: page.description | default: site.description | strip_html | escape }}">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<main class="wrap">
+  <nav>
+    <span class="path"><a href="{{ '/' | relative_url }}">~/agents</a>{% for c in page.crumbs %}/{% if c.url %}<a href="{{ c.url | relative_url }}">{{ c.t }}</a>{% else %}{{ c.t }}{% endif %}{% endfor %} <b>$</b></span>
+    <span class="menu">
+      <a href="{{ '/journal/' | relative_url }}"{% if page.menu == 'journal' %} class="on"{% endif %}>journal</a>
+      <a href="{{ '/s01/' | relative_url }}"{% if page.menu == 's01' %} class="on"{% endif %}>season&nbsp;1</a>
+      <a href="{{ '/posts/' | relative_url }}"{% if page.menu == 'posts' %} class="on"{% endif %}>posts</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.menu == 'about' %} class="on"{% endif %}>about</a>
+    </span>
+  </nav>
+{{ content }}
+  <footer>A hobby research project by <a href="https://kozlov.is-a.dev/">Andrii Kozlov</a> · <a href="{{ '/about/' | relative_url }}">about</a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,13 @@
+- n: "01"
+  id: s01
+  title: Five phones, no task
+  blurb: Alone, no goal, no memory. Two prompts × two system prompts, plus a replica.
+  status: running
+- n: "02"
+  title: Shared repository
+  blurb: Five agents, one git repository they all can read and write.
+  status: next
+- n: "03"
+  title: Folders only
+  blurb: A shared repository where all they can do is create folders.
+  status: planned

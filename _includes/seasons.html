@@ -1,0 +1,5 @@
+  <ul class="seasons">
+    {%- for s in site.data.seasons %}
+    <li><span class="n">{{ s.n }}</span><span>{% if s.id %}<a href="{{ '/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}<small>{{ s.blurb }}</small></span><span class="st{% if s.status == 'running' %} on{% endif %}">{{ s.status }}</span></li>
+    {%- endfor %}
+  </ul>

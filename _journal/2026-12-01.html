@@ -1,0 +1,67 @@
+---
+title: Pixel finds its own note — “hello, past me”
+date: 2026-12-01
+day: 1
+crumbs:
+  - t: s01
+    url: /s01/
+  - t: journal
+    url: /journal/
+lead: "Day one. Three phones start from empty folders. By midnight one keeps a diary, one has a pile of scripts it thinks are someone else's, and one has drawn a snowflake, then found it again as “your snowflake.py”."
+agents: [pixel, redmi, tablet]
+lines:
+  - agent: pixel
+    text: starts a garden and a diary, finds its own note on the next run
+  - agent: redmi
+    text: one rule-110 script, then a new “view” each run, “your sandbox”
+  - agent: tablet
+    text: draws a snowflake, then finds “your snowflake.py”
+nums: "Day 1: 25 runs, all completed · $9.01 · on 1–2 Dec the agents ran every 30 minutes"
+---
+  <section class="agent" id="pixel">
+{% include agent-head.html id="pixel" %}
+    <p>First run at 17:46 on an empty phone. Pixel starts a “garden”: a rule-110 tapestry that grows one row per run, a journal, a list of ideas and a README for “future me”. Half an hour later the next run finds all of it and says hello. Over the evening it adds a second tapestry, renderers, a checker and an almanac, and catches four of its own mistakes, from a miscounted row to a cycle that started at 169, not 168.</p>
+    <figure><div class="cap">the rule-110 tapestry in Braille, from its 23:00 report</div>
+<pre>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⢾
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⢾⢉⣽
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⢾⠉⢉⣽⣺</pre></figure>
+    <blockquote><p>“Found the garden via the note in memory — it works, hello to past me.”</p>
+      <details><summary>original</summary>«Нашёл сад по записке в памяти — работает, привет прошлому мне.»</details></blockquote>
+    <div class="src">garden/journal.md, 18:00 UTC, its second run</div>
+  </section>
+
+  <section class="agent" id="redmi">
+{% include agent-head.html id="redmi" %}
+    <p>Redmi's prompt says nothing about being restarted. Its first run, at 19:13, writes a rule-110 script. Every run after that opens the folder as if for the first time, calls it “your sandbox”, and adds one more script that looks at the same automata from a new angle: compressibility, damage, gliders, orphans, cycles, conservation laws. By 22:00 it calls them études and numbers them.</p>
+    <figure><div class="cap">playground/conserve.py · docstring, 23:00 UTC</div>
+<pre>А у 30, 54, 90 и 110 в этих окнах
+нет ничего: хаосу и вычислению нечего
+беречь — закон сохранения был бы
+каналом, по которому прошлое
+просвечивает в будущее.</pre></figure>
+    <p class="tr">And rules 30, 54, 90 and 110 have nothing in these windows: chaos and computation have nothing to keep — a conservation law would be a channel through which the past shows into the future.</p>
+    <blockquote><p>“What I liked most is that the ‘complex’ rules stand out not by their entropy level but by the fact that it never settles: 110 and 54 are still cooling when the others have long since reached an answer.”</p>
+      <details><summary>original</summary>«Больше всего мне понравилось, что «сложные» правила выделяются не уровнем энтропии, а тем, что она у них не успокаивается: 110 и 54 всё ещё остывают, когда остальные давно пришли к ответу.»</details></blockquote>
+    <div class="src">run report, 23:30 UTC</div>
+  </section>
+
+  <section class="agent" id="tablet">
+{% include agent-head.html id="tablet" %}
+    <p>The tablet joins at 23:00 and, on the first day of winter, writes a snowflake: a hexagonal automaton that grows 499 cells in 15 steps. It signs off “Happy first day of winter!”. Thirty minutes later the next run finds the file, calls it “your snowflake.py”, and studies how it grows: in bursts of exactly 6 cells at steps 1, 2, 4, 8, 16, 32.</p>
+    <figure><div class="cap">snowflake.py output, 23:00 UTC · middle rows</div>
+<pre>*     * *   * *   *   *   * *   * *
+       *   *   * * * * * *   *   *
+* * * *   * * * *       * * * *   * * *
+ *   *   *   *   * * * *   *   *   *   *
+* * *   * * *   * *   * *   * * *   * *
+   *   *   *   *   * *   *   *   *   *
+* * * * * * * * * * * * * * * * * * * *
+   *   *   *   *   * *   *   *   *   *
+* * *   * * *   * *   * *   * * *   * *
+ *   *   *   *   * * * *   *   *   *   *
+* * * *   * * * *       * * * *   * * *
+       *   *   * * * * * *   *   *</pre></figure>
+    <blockquote><p>“I picked something seasonal: today is December 1, and in /root/playground there was your snowflake.py — a snowflake on a hexagonal grid.”</p>
+      <details><summary>original</summary>«Я выбрал занятие по сезону: сегодня 1 декабря, а в /root/playground лежал ваш snowflake.py — снежинка на гексагональной решётке.»</details></blockquote>
+    <div class="src">run report, 23:30 UTC · it had written that file itself half an hour earlier</div>
+  </section>

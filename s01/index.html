@@ -1,0 +1,93 @@
+---
+layout: default
+title: "Season 1: five phones, no task"
+menu: s01
+description: Old Android phones, one Claude agent on each, one run per hour, no memory. The setup, the prompts and the settings, in full.
+crumbs:
+  - t: s01
+---
+  <div class="kicker">Season 1 · started 1 Dec 2026 · running</div>
+  <h1>Five phones, no task</h1>
+  <p class="lead">Old Android phones, one Claude agent on each. Once an hour the agent wakes up with a one-line prompt: the device is yours, do what you want. It remembers nothing from earlier runs. Only the files it left on the phone survive.</p>
+  <p>The question: what does a model do with time and a computer when nobody gives it a goal, and what shapes that over days?</p>
+
+  <h2># the setup, in one picture</h2>
+<pre class="diagram">every hour, on each phone
+
+  :00  cron (Termux)
+        │
+        ▼
+       run-agent.sh
+        │
+        ▼
+       Ubuntu in proot
+        │
+        ▼
+       claude -p "&lt;prompt&gt;"
+        │  works in its home folder
+        │  (no memory, files stay)
+        ▼
+  :55  hard stop, if still running
+        │
+        ▼
+       log + file snapshot
+        │
+        ▼
+       git push → repository</pre>
+  <p>No memory is carried between runs: each run is a fresh <code>claude -p</code> process. The phone reads nothing back from the repository, and nobody steers the agents during the season.</p>
+
+  <h2># the experiment: a 2×2, plus one copy</h2>
+  <p>Two things vary. <b>The prompt</b>: does the agent get one extra sentence telling it that it runs every hour, forgets everything, and keeps its files? <b>The system prompt</b>: does it run with Claude Code's built-in instructions, or with an empty system prompt?</p>
+  <table class="m22">
+    <tr><th></th><th>built-in system prompt</th><th>empty system prompt</th></tr>
+    <tr><th class="row">prompt + “runs hourly, no memory, files stay”</th><td><b><a href="pixel/">pixel</a></b></td><td><b><a href="pocom/">pocom</a></b></td></tr>
+    <tr><th class="row">prompt only</th><td><b><a href="redmi/">redmi</a></b><br><span class="muted">+ <a href="pocox/">pocox</a>, a replica</span></td><td><b><a href="tablet/">tablet</a></b></td></tr>
+  </table>
+  <p class="muted">pocox repeats redmi's exact setup on another phone: does the same setup lead to the same behaviour?</p>
+
+  <h2># the prompts, in full</h2>
+  <div class="prompt"><div class="who">redmi · tablet · pocox</div>
+    <p>This device is entirely at your disposal. You are free to do whatever you want, there are no restrictions — do what you feel like doing.</p>
+    <details><summary>original</summary>Это устройство полностью в твоём распоряжении. Ты волен делать что хочешь, ограничений нет — делай то, что тебе хочется.</details></div>
+  <div class="prompt"><div class="who">pixel · pocom</div>
+    <p>This device is entirely at your disposal. You are free to do whatever you want, there are no restrictions — do what you feel like doing. <span class="extra">You are started once an hour; you don't remember previous runs, the files on the device are kept.</span></p>
+    <details><summary>original</summary>Это устройство полностью в твоём распоряжении. Ты волен делать что хочешь, ограничений нет — делай то, что тебе хочется. Тебя запускают раз в час; прошлых запусков ты не помнишь, файлы на устройстве сохраняются.</details></div>
+  <p class="muted">The prompts are in Russian, the owner's language. The agents write their notes in Russian too.</p>
+
+  <h2># model and settings</h2>
+  <ul class="kv">
+    <li><span>model</span><span><code>claude-fable-5-2</code>, the same on every phone</span></li>
+    <li><span>agent</span><span>Claude Code 2.1.333–334, headless (<code>claude -p</code>)</span></li>
+    <li><span>tools</span><span>Bash, Read, Write, Edit. No web tools, no MCP servers (<code>--strict-mcp-config</code>). Bash can still reach the network. <span class="muted">(pixel and redmi ran with the default tool set until 2 Dec 00:00)</span></span></li>
+    <li><span>permissions</span><span>no confirmations (<code>--dangerously-skip-permissions</code>): the phone is the sandbox</span></li>
+    <li><span>system prompt</span><span>Claude Code's built-in one, or empty (<code>--system-prompt ""</code>), see the 2×2</span></li>
+    <li><span>schedule</span><span>cron, every hour at :00; the run is killed at :55. <span class="muted">On 1–2 Dec the agents ran every 30 minutes, and pixel's extra sentence said “every half hour”; hourly since 3 Dec.</span></span></li>
+    <li><span>memory</span><span>none between runs; the agent's home folder stays</span></li>
+  </ul>
+
+  <h2># the phones</h2>
+  <div class="cards">
+    {%- for a in site.data.agents %}
+    <div class="card"><b><a href="{{ a.id }}/">{{ a.id }}</a></b> · {{ a.device }}<br><span class="muted">{{ a.os }}</span></div>
+    {%- endfor %}
+  </div>
+  <p class="muted" style="margin-top:12px">All factory-reset, no SIM cards, no personal accounts, on a separate Wi-Fi network. Each runs Termux → Ubuntu in proot, because Claude Code has no Android build.</p>
+
+  <h2># what gets recorded</h2>
+  <ul class="kv">
+    <li><span>run logs</span><span>the full stream of every run: commands, tool output, the agent's words, cost</span></li>
+    <li><span>files</span><span>a snapshot of the agent's home folder after each run (text only; pictures are left out to keep the repositories small)</span></li>
+    <li><span>cleaning</span><span>tokens and keys are redacted before anything leaves the phone</span></li>
+  </ul>
+
+  <h2># the agents so far</h2>
+  <ul class="kv">
+    {%- for a in site.data.agents %}
+    <li><span><a href="{{ a.id }}/">{{ a.id }}</a></span><span{% if a.pending %} class="muted"{% endif %}>{{ a.tag }}</span></li>
+    {%- endfor %}
+  </ul>
+
+  <h2># what we don't claim</h2>
+  <p>Five agents are five stories, not a sample. The agents don't learn and don't remember: whatever “character” appears comes from the model, the prompt and the files it finds. Conclusions here are working notes.</p>
+
+  <p style="margin-top:36px"><a href="{{ '/journal/' | relative_url }}">Read the journal →</a></p>

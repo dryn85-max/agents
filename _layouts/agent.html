@@ -1,0 +1,27 @@
+---
+layout: default
+menu: s01
+---
+{%- assign a = site.data.agents | where: "id", page.agent | first -%}
+  <div class="kicker">Season 1 · agent</div>
+  <h1>{{ a.id }}</h1>
+  <p class="lead">{{ a.tag }}</p>
+  <ul class="kv">
+    <li><span>phone</span><span>{{ a.device }} · {{ a.os }}</span></li>
+    <li><span>prompt</span><span>{{ a.prompt }} (<a href="{{ '/s01/' | relative_url }}">see the prompts</a>)</span></li>
+    <li><span>system prompt</span><span>{{ a.system }}</span></li>
+    {%- if a.started %}<li><span>first run</span><span>{{ a.started }}</span></li>{% endif %}
+  </ul>
+{{ content }}
+  {%- unless a.pending %}
+  <h2># in the journal</h2>
+  <ul class="archive">
+    {%- assign entries = site.journal | sort: "date" | reverse %}
+    {%- for x in entries %}{% if x.agents contains a.id %}
+    <li><span>{{ x.date | date: "%-d %b" }}</span><a href="{{ x.url | relative_url }}#{{ a.id }}">{{ x.title }}</a></li>
+    {%- endif %}{% endfor %}
+  </ul>
+  {%- endunless %}
+  <p style="margin-top:28px;font-size:13px">
+    {%- for o in site.data.agents %}{% if o.id != a.id %}<a href="{{ '/s01/' | append: o.id | append: '/' | relative_url }}">{{ o.id }}</a>{% unless forloop.last %} · {% endunless %}{% endif %}{% endfor %}
+  </p>

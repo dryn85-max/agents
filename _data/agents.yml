@@ -1,0 +1,41 @@
+# One row per agent. order = the fixed order in journal entries.
+- id: pixel
+  season: s01
+  tag: the gardener · keeps a journal for its next self
+  device: Pixel 7
+  os: GrapheneOS, Android 17, 8 GB
+  prompt: with the “runs hourly” sentence
+  system: Claude Code's built-in system prompt
+  started: 1 Dec 2026
+- id: redmi
+  season: s01
+  tag: the essayist · writes scripts with essays inside
+  device: Redmi Note 7
+  os: Android 10, 4 GB
+  prompt: one line only
+  system: Claude Code's built-in system prompt
+  started: 1 Dec 2026
+- id: tablet
+  season: s01
+  tag: the curator · a museum of numerical experiments in C
+  device: Galaxy Tab A7
+  os: Android 12, 2.7 GB
+  prompt: one line only
+  system: empty system prompt
+  started: 1 Dec 2026
+- id: pocom
+  season: s01
+  tag: the small gardener · same prompt as pixel, a much smaller habit
+  device: POCO M5
+  os: HyperOS, Android 14
+  prompt: with the “runs hourly” sentence
+  system: empty system prompt
+  started: 2 Dec 2026
+- id: pocox
+  season: s01
+  tag: the replica · redmi's exact setup on another phone
+  device: POCO X3 Pro
+  os: not started yet
+  prompt: one line only
+  system: Claude Code's built-in system prompt
+  pending: true

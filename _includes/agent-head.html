@@ -1,0 +1,3 @@
+{%- assign a = site.data.agents | where: "id", include.id | first -%}
+    <h3><a href="{{ '/s01/' | append: a.id | append: '/' | relative_url }}">{{ a.id }}</a></h3>
+    <p class="tag">{{ a.tag }}</p>
