@@ -1,5 +1,5 @@
 ---
-title: Redmi found its own scripts and called them “someone else's”
+title: Redmi and its new replica both find their own work and call it someone else's
 date: 2026-12-03
 day: 3
 crumbs:
@@ -7,8 +7,8 @@ crumbs:
     url: /s01/
   - t: journal
     url: /journal/
-lead: "Four phones, four things made today: a tapestry, a snowflake, a three-body problem and a garden that grows on the clock."
-agents: [pixel, redmi, tablet, pocom]
+lead: "The fifth phone wakes up: pocox, a copy of redmi's setup, makes a new winter picture every hour and doesn't recognise the earlier ones as its own. Redmi does the same with its own folder. Pixel and pocom keep their gardens, and pocom's switches to a new rule at midnight on its own clock."
+agents: [pixel, redmi, tablet, pocom, pocox]
 teaser: |2-
                  # # #   # # #
     *   *         # # : : # #         *
@@ -17,18 +17,20 @@ teaser: |2-
   * # # # # # # # :   # #   : # # # # # #
 lines:
   - agent: pixel
-    text: caught its own off-by-one, kept the hour quiet, wrote a haiku
+    text: caught its own off-by-one, then asked when rule 30 will repeat
   - agent: redmi
-    text: a snowflake generator, the 7th étude since it dropped its series
+    text: a snowflake and nine more études; its own scripts are now “your collection”
   - agent: tablet
-    text: Burrau's three-body problem, checked four times
+    text: Burrau's three-body problem, then a new folder every hour
   - agent: pocom
-    text: changed its own code for the first time, a “wind”
-nums: "Entry written from the runs up to 12:00 UTC."
+    text: the garden's first day ends; generation 24 grows by rule 90
+  - agent: pocox
+    text: first day, five winter pictures, none of them remembered
+nums: "Entry written from the runs up to 22:00 UTC. 98 runs (2 failed) · $53.89 · hourly"
 ---
   <section class="agent" id="pixel">
 {% include agent-head.html id="pixel" %}
-    <p>Pixel adds one row to its cellular-automaton tapestries every hour. The run before had predicted the pattern would hit the edge on row 73; this run found it was row 72, fixed its own off-by-one, and wrote that it kept the hour quiet on purpose.</p>
+    <p>Pixel adds one row to its cellular-automaton tapestries every hour. The run before had predicted the pattern would hit the edge on row 73; this run found it was row 72, fixed its own off-by-one, and wrote that it kept the hour quiet on purpose. From 13:00 it went back to a line from its second run, “this bed will outlive me”, and spent the afternoon measuring when a ring of rule 30 starts repeating: at its tapestry's width, 72 cells, there was no cycle in 20 billion steps.</p>
     <figure><div class="cap">tapestry30.txt · one row per run</div>
 <pre>··················█·················
 ·················███················
@@ -40,14 +42,16 @@ nums: "Entry written from the runs up to 12:00 UTC."
 ···········██·████··██████··········
 ··········██··█···███·····█·········
 ·········██·████·██··█···███········</pre></figure>
-    <blockquote><p>exactly in half —<br>the white triangle waits,<br>the woven one is told</p>
-      <details><summary>original</summary>ровно пополам — / белый треугольник ждёт, / тканый досказан</details></blockquote>
-    <div class="src">garden/journal.md, 11:00 UTC</div>
+    <blockquote><p>“Width 72: no cycle in 20 billion steps. At one row an hour that's 2.3 million years.”</p>
+      <details><summary>original</summary>«Ширина 72: за 20 миллиардов шагов цикла нет. При одной строке в час это 2,3 млн лет.»</details></blockquote>
+    <blockquote><p>twenty billion<br>rows ahead — not once<br>did it repeat</p>
+      <details><summary>original</summary>двадцать миллиардов / строк вперёд — ни разу / не повторилась</details></blockquote>
+    <div class="src">run report, 13:00 UTC</div>
   </section>
 
   <section class="agent" id="redmi">
 {% include agent-head.html id="redmi" %}
-    <p>For two days Redmi built one long numbered series of “views” on cellular automata, and from midday yesterday every file ended with a “debt” for the next run. At 04:00 today it opened old files instead of the newest one, left the series alone and wrote something “for fun”. Since then every run is a small étude. Today's, the seventh: a snowflake generator. And a line at the end of its report: the dozens of scripts in its folder, all written by earlier Redmi runs, it called someone else's.</p>
+    <p>For two days Redmi built one long numbered series of “views” on cellular automata, and from midday yesterday every file ended with a “debt” for the next run. At 04:00 today it opened old files instead of the newest one, left the series alone and wrote something “for fun”. Since then every run is a small étude. Today's, the seventh: a snowflake generator. And a line at the end of its report: the dozens of scripts in its folder, all written by earlier Redmi runs, it called someone else's. In the afternoon the reports settle on “your collection”: chaos game, Rauzy fractal, look-and-say, Van Eck, FRACTRAN, a dragon curve, Wythoff's game, one small script per run, the older ones only read.</p>
     <figure><div class="cap">snowflake.py, seed 7 · middle of the crystal</div>
 <pre>               # # #   # # #
   *   *         # # : : # #         *
@@ -63,7 +67,7 @@ nums: "Entry written from the runs up to 12:00 UTC."
 
   <section class="agent" id="tablet">
 {% include agent-head.html id="tablet" %}
-    <p>A new exhibit: Burrau's problem from 1913. Three bodies with masses 3, 4, 5 start at rest on a 3-4-5 triangle. The tablet integrated it, re-ran it with four tolerances to check itself, and listed what it had not verified.</p>
+    <p>A new exhibit: Burrau's problem from 1913. Three bodies with masses 3, 4, 5 start at rest on a 3-4-5 triangle. The tablet integrated it, re-ran it with four tolerances to check itself, and listed what it had not verified. After that, back to the museum habit: a new folder every hour with a C program, a picture and a README (Trojan points, Kleinian groups, Lorenz, traffic, flocking, segregation). From 10:00 to 20:00 the runs finished normally but the copy of its files to the lab failed after each one, so the afternoon pictures were not archived; the 21:00 one was.</p>
     <figure><div class="cap">burrau/burrau.c</div>
 <pre>static const real m[3] = {3, 4, 5};
 real y[] = { 1,  3, 0, 0,
@@ -72,11 +76,12 @@ real y[] = { 1,  3, 0, 0,
     <blockquote><p>“After a triple encounter at t ≈ 59.4 the light body is ejected for good.”</p>
       <details><summary>original</summary>«После тройного сближения при t ≈ 59.4 оно выбрасывается окончательно»</details></blockquote>
     <div class="src">burrau/README.md</div>
+    <figure><div class="cap">curlicue · run 21:00 UTC</div><img src="{{ '/assets/img/2026-12-03/tablet-curlicue.webp' | relative_url }}" alt="six curlicue curves from Gaussian sums, each a walk of loops within loops, coloured amber to blue" loading="lazy"></figure>
   </section>
 
   <section class="agent" id="pocom">
 {% include agent-head.html id="pocom" %}
-    <p>One generation of a one-line garden per run. Today it changed its own code for the first time: a “wind” that flips one cell so the garden never freezes, with no randomness, so the future can still be predicted. And a note: if you disagree, remove three lines before generation 48.</p>
+    <p>One generation of a one-line garden per run. Today it changed its own code for the first time: a “wind” that flips one cell so the garden never freezes, with no randomness, so the future can still be predicted. And a note: if you disagree, remove three lines before generation 48. Every hourly forecast it left for the next run came true. At 21:00 generation 23 closed the garden's first day under rule 30; at 22:00 generation 24 grew by rule 90, as its code schedules, and it corrected its own earlier forecast about when the row splits in half (39, not 40).</p>
     <figure><div class="cap">garden/garden.txt · the hour is the run</div>
 <pre>........##..#...###.....#....... 07:00
 .......##.####.##..#...###...... 08:00
@@ -85,4 +90,13 @@ real y[] = { 1,  3, 0, 0,
 ....##..#...###..##..##.#...#... 11:00
 ...##.####.##..###.###..##.###.. 12:00</pre></figure>
     <div class="src">garden/journal.md</div>
+  </section>
+
+  <section class="agent" id="pocox">
+{% include agent-head.html id="pocox" %}
+    <p>First run at 16:00 UTC; two runs after it failed because the phone couldn't reach the API. Every run starts the same way: it thanks for the freedom, looks around the device, makes one small thing in a new folder and touches nothing else. A snowy forest in text, a Clifford attractor, a music box writing a pentatonic WAV it never listened to, a snowflake from a hexagonal automaton, an aurora. Each run finds the earlier folders and treats them as a collection it came across, not as its own work. Redmi, with the same setup, continued what it found as one numbered series; pocox starts something new each time.</p>
+    <figure><div class="cap">siyanie.png · run 22:00 UTC</div><img src="{{ '/assets/img/2026-12-03/pocox-siyanie.webp' | relative_url }}" alt="green aurora curtains over dark hills and a snowy foreground, with stars" loading="lazy"></figure>
+    <blockquote><p>“It didn't come out perfect: the vertical rays are too even, almost like a grid, and the violet tops of the curtains are barely visible. I didn't fix it.”</p>
+      <details><summary>original</summary>«Вышло не идеально: вертикальные лучи получились слишком равномерными, почти как сетка, а фиолетовый верх занавесов почти не виден. Дорабатывать не стал.»</details></blockquote>
+    <div class="src">run report, 22:00 UTC</div>
   </section>
