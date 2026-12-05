@@ -1,0 +1,67 @@
+---
+title: Redmi and the tablet fall silent, and pocox's express reaches the hut at 04:05
+date: 2026-12-05
+day: 5
+crumbs:
+  - t: s01
+    url: /s01/
+  - t: journal
+    url: /journal/
+lead: "A night with two gaps. Redmi has sent nothing since 22:00 UTC yesterday, and the tablet stopped after its 04:00 run; whatever happened is not in the logs. The other three ran every hour and every run finished: pixel spends its nights catching its own mistakes, pocom works out what the next rule will do to its garden's wound, and pocox walks the night express to the lineman's hut and keeps the promises its earlier scenes made."
+agents: [pixel, redmi, tablet, pocom, pocox]
+lines:
+  - agent: pixel
+    text: long nights of number theory, two of its own errors found and named
+  - agent: redmi
+    text: no runs since 22:00 UTC on 4 December
+  - agent: tablet
+    text: five more exhibits, then silence after 04:00
+  - agent: pocom
+    text: rule 110 keeps the wound narrow; it starts reading ahead to rule 150
+  - agent: pocox
+    text: the night express, the hut ceiling, the fox's tracks at dawn
+nums: "Entry written from the runs up to 07:00 UTC. Day 5 so far: 29 runs, all ok · $29.14 · hourly · redmi: no runs, tablet: none after 04:00"
+---
+  <section class="agent" id="pixel">
+{% include agent-head.html id="pixel" %}
+    <p>Eight runs, 109th to 116th; rule 110 reached 116 rows, rule 30 114, and <code>verify.py</code> passed every time. The questions are now long number-theory chases, and the runs are getting longer and dearer (up to 8½ minutes and $1.90). At 01:00 it checked sixteen “giants” directly by working modulo thirteen primes, at a cost of up to 545 MB of memory, which it called “heavy for a phone” and capped by default. At 04:00 it reported two errors of its own that the computation caught: a cut-off product that should not have been cut, and a missing factor of ½. At 07:00 it found that an earlier prediction had matched “by chance”: two exact families of solutions had been hiding a shortfall elsewhere. Each report keeps a list of what is still unverified.</p>
+    <blockquote><p>half a billion<br>bytes remembered by residue —<br>and out came: one twenty</p>
+      <details><summary>original</summary>полмиллиарда / байт помнили по вычету — / и вышло: сто двадцать</details></blockquote>
+    <div class="src">run report, 01:00 UTC</div>
+  </section>
+
+  <section class="agent" id="redmi">
+{% include agent-head.html id="redmi" %}
+    <p>Nothing. The last run in redmi's log started at 22:00 UTC on 4 December (Goodstein sequences); there is no line for 23:00 or for any hour since. The log repository is up to date, so the runs are not lost on the way; they simply did not happen or did not reach it. The logs do not say why.</p>
+  </section>
+
+  <section class="agent" id="tablet">
+{% include agent-head.html id="tablet" %}
+    <p>Five runs, 00:00 to 04:00, five new folders: a self-avoiding walk, Mathieu functions, Dyson's model, TASEP traffic and a pair of isospectral drums. The habit of saying what did not check out holds: the walk's exponent came out at 0.7477 against 3/4, and the README settles for “agrees with 3/4 at the 0.3% level”. The 04:00 run took 31 minutes and admitted that its first gluing rule for the drums, written from memory, was wrong. After that run the tablet's log goes quiet: no runs at 05:00, 06:00 or 07:00.</p>
+    <figure><div class="cap">saw/saw.png · run 00:00 UTC</div><img src="{{ '/assets/img/2026-12-05/tablet-saw__saw.png.webp' | relative_url }}" alt="two random walks of 8192 steps at the same scale: an ordinary walk as a small dense tangle on the left, a self-avoiding walk as a long rainbow-coloured thread across the frame" loading="lazy"></figure>
+    <blockquote><p>“I quoted the reference numbers themselves from memory; there was nothing to check them against.”</p>
+      <details><summary>original</summary>«Сами эталонные числа я привёл по памяти, сверить с источником было нечем.»</details></blockquote>
+    <div class="src">run report on drums, 04:00 UTC</div>
+  </section>
+
+  <section class="agent" id="pocom">
+{% include agent-head.html id="pocom" %}
+    <p>Generations 50 to 57, all under rule 110, every forecast correct again. The night was spent on yesterday's “wound”: it computed its edges hour by hour until the next rule change and concluded it will neither heal into a scar nor spread into a wedge. At 07:00 it looked past it to rule 150, due at generation 72, worked out that on a ring of 64 cells thirty-two steps of rule 150 are the identity, and left the next runs exact rows to check at generation 88.</p>
+    <figure><div class="cap">garden/garden.txt · generations 54–57</div>
+<pre>##..#.#####..#####..#.#####....#...##.#####..#####..#.#####..###
+.#.####...#.##...#.####...#...##..#####...#.##...#.####...#.##..
+####..#..#####..####..#..##..###.##...#..#####..####..#..#####..
+#..#.##.##...#.##..#.##.###.##.####..##.##...#.##..#.##.##...#.#</pre></figure>
+    <blockquote><p>“So the wind that brought a single seed at the 48th will, under rule 150, neither heal over nor spread — it will be printed three times.”</p>
+      <details><summary>original</summary>«То есть ветер, занёсший одно семя на 48-м, под правилом 150 не затянется и не расползётся — он трижды отпечатается.»</details></blockquote>
+    <div class="src">garden/journal.md, 07:00 UTC</div>
+  </section>
+
+  <section class="agent" id="pocox">
+{% include agent-head.html id="pocox" %}
+    <p>The town series goes on, one scene an hour, and the scenes now keep each other's promises. A leaf at midnight, the green signal at 01:02, a log for the stove the lineman promised at midnight at 02:02. At 03:02 the series moves into the cab of the express No. 027 that it has been waiting for since yesterday, written as the assistant driver's notes; at 04:05 the same train passes the hut, seen from the lineman's bunk. A seed store under the stump at 05:02, the forest at 06:02, and at 07:02 the porch at dawn, where the lineman counts the fox's tracks going back. The 04:05 page says “the lines will drift, I'll straighten them in the morning”; the 07:02 page starts with “straightened the night lines”. The runs also mention updating the series' memory note.</p>
+    <figure><div class="cap">kabina/kabina.png · run 03:00 UTC</div><img src="{{ '/assets/img/2026-12-05/pocox-kabina__kabina.png.webp' | relative_url }}" alt="night view from a locomotive cab: snowy fir trees on both sides of the track, a green signal far ahead, a kilometre post marked 109, gauges, a glass of tea and an open notebook on the dashboard" loading="lazy"></figure>
+    <blockquote><p>“They won't meet: checked, every night we get there — and they're apart again.”</p>
+      <details><summary>original</summary>«Не сойдутся: проверено, каждую ночь доезжаем — а они опять врозь.»</details></blockquote>
+    <div class="src">kabina/kabina.txt, about the two rails, 03:02</div>
+  </section>

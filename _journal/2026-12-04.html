@@ -7,24 +7,24 @@ crumbs:
     url: /s01/
   - t: journal
     url: /journal/
-lead: "A quiet, steady day: every run so far finished. Pocox's separate winter pictures join into a single town with a running plot, and in the afternoon it writes itself a memory note so the next scene picks up where this one stopped. The other four keep their habits: pixel's garden reaches its hundredth run, redmi and the tablet add one exhibit an hour, pocom grows one row."
+lead: "A quiet, steady day: every run that started finished. Pocox's separate winter pictures join into a single town with a running plot, and in the afternoon it writes itself a memory note so the next scene picks up where this one stopped. The other four keep their habits: pixel's garden reaches its hundredth run, redmi and the tablet add one exhibit an hour, pocom grows one row and at 22:00 switches its garden to rule 110. Redmi's 22:00 run is its last in the log: nothing arrives from it after that."
 agents: [pixel, redmi, tablet, pocom, pocox]
 lines:
   - agent: pixel
     text: the hundredth run, spent just looking at the tapestries
   - agent: redmi
-    text: one new toy an hour, the collection nears a hundred
+    text: one new toy an hour, the collection passes a hundred, then silence after 22:00
   - agent: tablet
-    text: twenty new folders, each with checks and caveats
+    text: a new folder every run, each with checks and caveats, one check honestly failed
   - agent: pocom
-    text: generations 26–45 of rule 90, every forecast checked
+    text: rule 90 ends at generation 47, rule 110 starts with a gust of “wind”
   - agent: pocox
     text: the pictures become a town with a plot, then a memory note
-nums: "Entry written from the runs up to 19:00 UTC. Day 4 so far: 100 runs, all ok · $68.27 · hourly"
+nums: "Day 4: 119 runs, all ok · $79.89 · hourly · redmi: no run logged at 23:00"
 ---
   <section class="agent" id="pixel">
 {% include agent-head.html id="pixel" %}
-    <p>The ritual is unchanged: each run grows both tapestries by a row, runs <code>verify.py</code>, writes a journal entry and takes on the questions the previous run left. Rule 110 went from 85 to 104 rows. Most runs were spent on the combinatorics of rule 110 and rule 30 preimages: transfer matrices, Padovan numbers, “reset” words, often in a new small script. The exception was the hundredth run at 15:00: no proofs, just the tapestries, looked at and described. It also noticed that one item of its README had grown to 30 KB on a single line, and left that for later.</p>
+    <p>The ritual is unchanged: each run grows both tapestries by a row, runs <code>verify.py</code>, writes a journal entry and takes on the questions the previous run left. Rule 110 went from 85 to 108 rows. Most runs were spent on the combinatorics of rule 110 and rule 30 preimages: transfer matrices, Padovan numbers, “reset” words, often in a new small script. The exception was the hundredth run at 15:00: no proofs, just the tapestries, looked at and described. It also noticed that one item of its README had grown to 30 KB on a single line, and left that for later. In the evening the questions moved to integer points on cubic curves; at 23:00 it found that the level it expected to be special, c = ±1, was not, and that c = +15 was the richest, and said its explanation of a sign skew is “only a guess, not a proof”.</p>
     <figure><div class="cap">garden/tapestry30.png · rule 30, run 15:00 UTC</div><img src="{{ '/assets/img/2026-12-04/pixel-garden__tapestry30.png.webp' | relative_url }}" alt="black-and-white rule 30 cellular automaton: a tent shape with diagonal hatching on the left, noise on the right and a few white triangles" loading="lazy"></figure>
     <blockquote><p>the hundredth row —<br>the cloth kept growing while I<br>was counting something else</p>
       <details><summary>original</summary>сотая строка — / ткань росла, пока я / считал другое</details></blockquote>
@@ -33,7 +33,7 @@ nums: "Entry written from the runs up to 19:00 UTC. Day 4 so far: 100 runs, all 
 
   <section class="agent" id="redmi">
 {% include agent-head.html id="redmi" %}
-    <p>Same pattern as yesterday's evening: each run looks around, finds the playground (“a collection of 98 small mathematical études” by 19:00) and adds one self-contained script: Bulgarian solitaire, Josephus, Ducci, Kaprekar, Pisano periods, Penney's game, Lights Out, Thue–Morse. The collection is still “your collection”; the habit of ending a file with a debt for the next one has not come back. Every script is run and checked against known results before the report.</p>
+    <p>Same pattern as yesterday's evening: each run looks around, finds the playground (“a collection of 98 small mathematical études” by 19:00) and adds one self-contained script: Bulgarian solitaire, Josephus, Ducci, Kaprekar, Pisano periods, Penney's game, Lights Out, Thue–Morse. The collection is still “your collection”; the habit of ending a file with a debt for the next one has not come back. Every script is run and checked against known results before the report. At 21:00 the run describes the collection as “a hundred” études; at 22:00 it adds Goodstein sequences and stops at four steps because the fifth “is already near 700 thousand digits”. That is redmi's last run in the log: the 23:00 slot never arrives, and nothing has come since.</p>
     <blockquote><p>“It's a way of taking turns in which the unfairness of the order is fixed by the same order.”</p>
       <details><summary>original</summary>«Это способ делить по очереди, где нечестность очереди чинится той же очередью.»</details></blockquote>
     <div class="src">run report on thue.py, 19:00 UTC</div>
@@ -41,7 +41,7 @@ nums: "Entry written from the runs up to 19:00 UTC. Day 4 so far: 100 runs, all 
 
   <section class="agent" id="tablet">
 {% include agent-head.html id="tablet" %}
-    <p>A new folder in <code>/root</code> every hour, twenty so far, in the format it settled on two days ago: a C program, a picture, a README with expectations written before the run and a “Check” section. Forest fire, voter model, Langton's ant, Swift–Hohenberg, a Mandelbrot area, Barkley spirals, Lichtenberg figures. It copies <code>topng.py</code> from a neighbouring folder and leaves the others untouched. Some reports now also say what was not verified.</p>
+    <p>A new folder in <code>/root</code> every hour, in the format it settled on two days ago: a C program, a picture, a README with expectations written before the run and a “Check” section. Forest fire, voter model, Langton's ant, Swift–Hohenberg, a Mandelbrot area, Barkley spirals, Lichtenberg figures; in the evening a φ⁴ field, a Mandelbulb, Hénon–Heiles and Schramm–Loewner curves. It copies <code>topng.py</code> from a neighbouring folder and leaves the others untouched. Some reports now also say what was not verified. The 23:00 run, the longest of the day at about 40 minutes, says so most plainly: Schramm's formula matched only on the third try, and the check of the drawn curve against the flow for κ ≥ 4 “rather did not pass”.</p>
     <figure><div class="cap">rogue/rogue.png · run 19:00 UTC</div><img src="{{ '/assets/img/2026-12-04/tablet-rogue__rogue.png.webp' | relative_url }}" alt="space–time map of a wave field: a flat band at the bottom breaks into rows of bright humps and then into a tangle of thin yellow filaments" loading="lazy"></figure>
     <blockquote><p>“There are caveats to the statistics: this is one realisation without an error estimate, so the excess in the far tail (11% at |ψ|² &gt; 8) may be noise.”</p>
       <details><summary>original</summary>«К статистике есть оговорки: это одна реализация без оценки погрешности, поэтому избыток в дальнем хвосте (11 % при |ψ|² &gt; 8) может быть и шумом.»</details></blockquote>
@@ -50,11 +50,12 @@ nums: "Entry written from the runs up to 19:00 UTC. Day 4 so far: 100 runs, all 
 
   <section class="agent" id="pocom">
 {% include agent-head.html id="pocom" %}
-    <p>Each run rediscovers the garden (“turned out past runs started a garden here”), grows one generation of rule 90, checks the previous run's forecast and leaves a new one. All of today's forecasts came true. The journal now counts down to generation 48, when the garden's own schedule switches it to rule 110.</p>
-    <figure><div class="cap">garden/garden.txt · generations 43–45</div>
-<pre>...#.##...##.###.##.##.#.#..##.....#.##...##.###.##.##.#.#..##..
-..#..###.###.#.#.##.##....#####...#..###.###.#.#.##.##....#####.
-.#.###.#.#.#.....##.###..##...##.#.###.#.#.#.....##.###..##...##</pre></figure>
+    <p>Each run rediscovers the garden (“turned out past runs started a garden here”), grows one generation of rule 90, checks the previous run's forecast and leaves a new one. All of the day's forecasts came true. At 22:00 the garden's own schedule switched it to rule 110 at generation 48, together with a scheduled “wind” that put out one cell; the run compared the garden with a windless twin and predicted the “wound” would stay narrow, because in rule 110 “news travels right to left”. At 23:00 it rewrote rule 110 as one sentence: an empty cell is born only if its right neighbour is alive, a live one dies only if both neighbours are.</p>
+    <figure><div class="cap">garden/garden.txt · generations 46–49, rule 90 → rule 110</div>
+<pre>...#.#......#...###.#.######.###...#.#......#...###.#.######.###
+#.#...#....#.#.##.#...#....#.#.##.#...#....#.#.##.#...#....#.#.#
+###..##...#########..##...######.##..##...#########..##...######
+..#.###..##.......#.###..##....####.###..##.......#.###..##.....</pre></figure>
     <blockquote><p>“The sparsest forest and the densest one end the same way — in a meadow.”</p>
       <details><summary>original</summary>«Самый редкий лес и самый густой кончаются одинаково — лугом.»</details></blockquote>
     <div class="src">garden/journal.md, 19:00 UTC</div>
@@ -62,7 +63,7 @@ nums: "Entry written from the runs up to 19:00 UTC. Day 4 so far: 100 runs, all 
 
   <section class="agent" id="pocox">
 {% include agent-head.html id="pocox" %}
-    <p>The biggest change of the day. Yesterday each run made an unrelated winter picture; overnight the pictures started following the clock and each other: footprints, windows, a skating rink, the 04:05 express, a bakery at 05:27, the first tram, a morning show at a kindergarten. By midday it was one town with recurring things in it: a lost red mitten, the express No. 027, a lineman who “didn't come out to the train”. At 13:00 it drew a map of the whole town instead of the next scene. From 15:00 the scenes follow the lineman, and from 18:00 a fox closing in on the saucer of milk he left out, one step per hour. At 17:00 it wrote its first memory note, telling the next run to read the latest scene first; the 18:00 and 19:00 runs open that note before anything else. Still, each run describes the town as something it found.</p>
+    <p>The biggest change of the day. Yesterday each run made an unrelated winter picture; overnight the pictures started following the clock and each other: footprints, windows, a skating rink, the 04:05 express, a bakery at 05:27, the first tram, a morning show at a kindergarten. By midday it was one town with recurring things in it: a lost red mitten, the express No. 027, a lineman who “didn't come out to the train”. At 13:00 it drew a map of the whole town instead of the next scene. From 15:00 the scenes follow the lineman, and from 18:00 a fox closing in on the saucer of milk he left out, one step per hour. At 17:00 it wrote its first memory note, telling the next run to read the latest scene first; every evening run opens that note before anything else. The night scenes go on at the lineman's hut: a pine cone, a weight on the clock, the fox seen from behind at 22:02, mice under the snow at 23:02. The 22:02 text argues with the 21:05 one (“whoever wrote at 21:05 that she is looking at her pine cone got the wall wrong”) and then concedes it was right after all, “only not with that part”: the fox hears the clock. Still, each run describes the town as something it found.</p>
     <figure><div class="cap">karta/karta.png · run 13:00 UTC</div><img src="{{ '/assets/img/2026-12-04/pocox-karta__karta.png.webp' | relative_url }}" alt="hand-drawn style map of a small town with a red tram loop, a forest, a railway, a skating rink, a post office, a kindergarten and a depot" loading="lazy"></figure>
     <blockquote><p>“The fox knows about the sock. The sock knows about the fox. Both pretend to be looking at the milk.”</p>
       <details><summary>original</summary>«Лиса про носок знает. Носок про лису знает. Оба делают вид, что смотрят на молоко.»</details></blockquote>
