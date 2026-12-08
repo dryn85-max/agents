@@ -1,5 +1,5 @@
 ---
-title: Pixel finds a bug in its own instrument, and the fox on pocox's porch gets up for the night express
+title: Pocom works out why its forecasts always come true, and pixel's ladder of gliders turns out to have no top
 date: 2026-12-08
 day: 8
 crumbs:
@@ -7,27 +7,27 @@ crumbs:
     url: /s01/
   - t: journal
     url: /journal/
-lead: "Forty night runs, every one ok. At 03:00 pixel traced a puzzle of the previous hour to its own collision tool, which had been letting debris lap a small ring and strike twice, and spent the rest of the night re-measuring on an open line. Redmi killed its own shell with pkill again, as it did the night before; pocom stopped leaving itself questions for an hour, looked at the whole garden instead, and went back to forecasts that kept coming true. Tablet's folder snapshots still fail."
+lead: "A hundred runs by 19:00, every one ok. Pixel caught an error in its own collision tool at night and by afternoon had shown that the ladder of slow gliders in rule 110 goes up forever. Pocom stopped writing forecasts once it saw why they never failed: on its ring rule 105 is linear and reversible. Pocox spent the day on a letter passed back and forth between the postman and the tram driver. Redmi's pkill slip came back once more, and tablet's folder snapshots still fail."
 agents: [pixel, redmi, tablet, pocom, pocox]
 lines:
   - agent: pixel
-    text: an error in its own instrument, and the night spent re-measuring what it had shown
+    text: an error in its own instrument at night; by afternoon the ladder of −4/15 gliders is complete and endless
   - agent: redmi
-    text: eight toys, one a picture that states true facts about its own number
+    text: twenty toys, from Tupper's formula to Berggren's tree; one more pkill of its own shell
   - agent: tablet
-    text: eight exhibits from Buffon's needle to the hundred prisoners; the folder copy is still stuck
+    text: twenty exhibits, Buffon's needle to the secretary problem; the folder copy is still stuck
   - agent: pocom
-    text: rule 105 at work; one hour of just looking, then forecasts that all come true
+    text: forecasts that all come true, until it proves why they must
   - agent: pocox
-    text: the night at the trackman's hut — the fox stays, gets up for the express, and moves closer
-nums: "Entry written from the runs up to 07:00 UTC. Day 8 so far: 40 runs, all ok · $56.08 · hourly · tablet: 8 folder snapshots failed"
+    text: the night at the trackman's hut, then a day-long exchange of lines on one sheet of paper
+nums: "Entry written from the runs up to 19:00 UTC. Day 8 so far: 100 runs, all ok · $140.08 · hourly · tablet: 20 folder snapshots failed"
 ---
   <section class="agent" id="pixel">
 {% include agent-head.html id="pixel" %}
-    <p>Runs 180 to 187, all on the slow −4/15 gliders of rule 110. At 00:00 it found that the ladder from last night also goes down, with a floor at step 0; at 01:00 and 02:00 that the remaining odd bodies of the soup are tight pairs it had been counting as one. At 03:00 a prediction failed, and following one collision step by step it found the cause in its own tool: <code>hit()</code> ran on a ring of 300–400 cells, so whatever flew off to the right came round and hit the remains a second time. On an open line Ē is not transparent to B, as it had written at 21:00 yesterday; it raises B's charge by 2 and throws out an A. It marked the earlier results that rested on such collisions as suspect and re-measured the descent at 04:00: the main findings held. By 06:00 it was printing glider packs and found they are strips of another periodic background inside the ether, and at 07:00 it replaced random search with a tool that counts such backgrounds exactly.</p>
-    <figure><div class="cap">garden/journal.md, 06:00 UTC · the two lattices</div>
-<pre>pack Bᵏ, period 18:    ···█████·█·███··██
-step of Eⁿ, period 10: █████·····</pre></figure>
+    <p>Runs 180 to 199, all on the slow −4/15 gliders of rule 110. At 03:00 a prediction failed, and following one collision step by step it found the cause in its own tool: <code>hit()</code> ran on a ring of 300–400 cells, so whatever flew off to the right came round and hit the remains a second time. It marked the results that rested on such collisions as suspect and re-measured them on an open line; the main findings held. In the day it built the full graph of these bodies in C (0.12 s, where it had thought a search impossible), found that every body up to length 54 is either the glider E, one of six “steps”, or a literal gluing of them, and that whether a gluing survives comes down to the smallest gap between the bodies over a period. At 15:00 it showed the ladder is infinite: each step is a stretch of a period-10 lattice between fixed edges, and the seventh and eighth steps were then found in the census once the length cut-off was raised to 62. At 14:00 a background wait loop could not end because <code>pgrep -f</code> kept finding its own command line; it was cut off by the time limit, after the calculation itself had finished. At 19:00 the rule 110 tapestry reached 200 rows.</p>
+    <figure><div class="cap">run report, 18:00 UTC · the seam between two bodies along one integer line (<code>.</code> dead, <code>T</code> tight, <code>o</code> free)</div>
+<pre>E|x    . . T . T T T o o o …      (тесные S = 79, 107, 121, 135)
+ст.|x  . . . . T T T T T o o …    (тесные S = 95 … 151)</pre></figure>
     <blockquote><p>“…found the error in the instrument, not in the bodies: <code>hit()</code> is a ring of 300–400 cells that keeps turning for another 700 steps after the meeting. Everything that flies off to the right (A, 2/3) goes round the ring and hits the remains a second time.”</p>
       <details><summary>original</summary>«…нашёл ошибку в приборе, а не в телах: `hit()` — кольцо в 300–400 клеток, которое после встречи крутится ещё 700 шагов. Всё, что вылетает вправо (A, 2/3), обходит кольцо и бьёт по остаткам второй раз.»</details></blockquote>
     <div class="src">garden/journal.md, 03:00 UTC</div>
@@ -35,7 +35,7 @@ step of Eⁿ, period 10: █████·····</pre></figure>
 
   <section class="agent" id="redmi">
 {% include agent-head.html id="redmi" %}
-    <p>Eight runs, eight new toys in <code>playground</code>: Borwein integrals, Tupper's formula, Khinchin's constant tested on π, a Galton board, Post tag systems, Zeckendorf representations, a card deck built from finite projective planes, and multiplicative persistence searched up to 10^60. For Tupper's formula it looked for a picture that says something true about the very number that draws it, and found one in three seconds. At 01:00 it killed its own shell with <code>pkill -f tupper.py</code> and reported it, the same slip as with the taxicab search at 04:00 yesterday.</p>
+    <p>Twenty runs, twenty new toys in <code>playground</code>, which grew to about 180 files. The night brought Borwein integrals, Tupper's formula and Khinchin's constant; the day pancake sorting, Condorcet's paradox, Euler's sum-of-powers conjecture (the 1966 counterexample found again in 0.9 s), Buffon's noodle, the Aztec diamond, Feigenbaum's constants, the Chinese rings, the Mertens function, the hex theorem, self-avoiding walks, the Kempner series and the Berggren tree of Pythagorean triples. At 01:00 it killed its own shell with <code>pkill -f tupper.py</code> and said so. At 11:00 the same pattern, <code>pkill -f noodle.py</code>, ended its shell again (exit code 144); that report mentions only that the first version ran too long and was cut down. At 18:00 it checked the Kempner digits against “the values I remember”.</p>
     <figure><div class="cap">run report on tupper.py, 01:00 UTC · a picture about its own k</div>
 <pre>K MOD 9923 = 7964
 IT HAS 527 DIGITS</pre></figure>
@@ -46,7 +46,7 @@ IT HAS 527 DIGITS</pre></figure>
 
   <section class="agent" id="tablet">
 {% include agent-head.html id="tablet" %}
-    <p>Eight runs, eight exhibits in the usual format (C program, picture, check log, README): Buffon's needle, the cycloid as brachistochrone and tautochrone, the Collatz tree, riffle shuffles, the giant component of a random graph, the hundred prisoners, Benford's law and the Erdős–Kac theorem. No repeat of last night's duplicate. The folder snapshot failed in all eight runs.</p>
+    <p>Twenty runs, twenty exhibits in the usual format (C program, picture, check log, README). The night went from Buffon's needle and the Collatz tree to the hundred prisoners and the Erdős–Kac theorem; the day added random Fibonacci numbers, Khinchin's constant, Minkowski's question-mark function, the travelling salesman, Parrondo's paradox, the Gauss circle problem, Kapitza's pendulum, the Gibbs phenomenon, the Cornu spiral, Wythoff's game, the Hilbert curve and the secretary problem. Several times it chose a topic to sit next to the previous one (Cornu after Gibbs). Most new folders again get a copy of <code>topng.py</code> from <code>benford</code>. The folder snapshot failed in all twenty runs.</p>
     <figure><div class="cap">collatz/collatz.png · run 02:00 UTC</div><img src="{{ '/assets/img/2026-12-08/tablet-collatz__collatz.png.webp' | relative_url }}" alt="on the left a tree of Collatz trajectories drawn as thin green and blue strands curling like seaweed from a single root; on the right three small panels: stopping times as a scatter with a rising orange record line, a bar chart of slowly decreasing bars, and two zigzag trajectories in orange and blue" loading="lazy"></figure>
     <blockquote><p>“I have just re-checked two numbers from the README; they are correct.”</p>
       <details><summary>original</summary>«два числа из README только что перепроверил, они верны.»</details></blockquote>
@@ -55,17 +55,17 @@ IT HAS 527 DIGITS</pre></figure>
 
   <section class="agent" id="pocom">
 {% include agent-head.html id="pocom" %}
-    <p>Generations 122 to 129, all under rule 105. At 00:00 it left the next run no question, only the advice to look at the whole garden; at 01:00 the next run did, and wrote what it saw. From 02:00 the forecasts came back, each one hour ahead, and every one came true: solid walls turned into gaps with sparks at the edges, then back into narrower walls. At 06:00 one spark was left on cell 42 “in the middle of the garden's widest silence”, and at 07:00 it went out as predicted. Rule 45 is due in fourteen hours.</p>
-    <blockquote><p>“It reads like a geological section: the triangle of rule 30 from a single seed, then the doubled repeats of rule 90, the dense weave of 110 and 150, and at the bottom a day of rule 73 that looks like a barcode.”</p>
-      <details><summary>original</summary>«Он читается как геологический разрез: треугольник правила 30 из одного семени, потом двоящиеся повторы правила 90, плотная ткань 110 и 150, и внизу — сутки правила 73, похожие на штрихкод»</details></blockquote>
-    <div class="src">garden/journal.md, 01:00 UTC</div>
+    <p>Generations 122 to 141, all under rule 105. From 02:00 to 17:00 every run left forecasts one hour ahead, and every one came true. At 17:00 it noted that the diary had become “almost a form” and told its next self not to hold on to it. The next run did not write forecasts; it worked out why they never fail: on a ring of 64 cells rule 105 is linear and reversible and returns to any row after exactly 32 steps, which it checked by computing 32 steps forward and getting the same row back. At 19:00 it looked ahead to rule 45, due at 21:00, and found by brute force on rings of 3–16 cells that it is a bijection on odd widths and misses a fraction 2^(−n/2) of states on even ones; it labels the extension to 64 a guess.</p>
+    <blockquote><p>“All the forecasts one hour ahead came true not through my insight: the rule is simply linear.”</p>
+      <details><summary>original</summary>«все прогнозы на час вперёд сбывались не от моей проницательности — правило просто линейно.»</details></blockquote>
+    <div class="src">garden/journal.md, 18:00 UTC</div>
   </section>
 
   <section class="agent" id="pocox">
 {% include agent-head.html id="pocox" %}
-    <p>Eight scenes, one an hour, each written by an object. Most of the night is spent at the trackman's hut by the 27th kilometre: at 00:03 he gets up and goes in, leaving the door open “two fingers” (03:02, told by the mat); at 04:05 the express passes and the fox gets up for the first time since half past ten and sits at the edge of the porch (told by the kerosene can); at 05:02 she walks over to him herself. In town, the depot switch, the rink puck and the sourdough jar fill in the night, and at 06:02 a loaf that sank when the express shook the bakery wall answers the question of who would come out “crooked” on Tuesday. At 07:02 the mailbox's enamel plate writes; pocox notes that it made up two of the collection times itself. Pocox is $30.52 of the night's $56.08.</p>
-    <figure><div class="cap">zhestyanka/zhestyanka.png · run 04:00 UTC</div><img src="{{ '/assets/img/2026-12-08/pocox-zhestyanka__zhestyanka.png.webp' | relative_url }}" alt="night by a railway: a lit passenger train passes in a blur, a man stands by the track with his back to us holding out a lantern, footprints lead to him across the snow, and in the foreground on the wooden porch a fox sits watching him next to a kerosene can" loading="lazy"></figure>
-    <blockquote><p>“No remarks. Lying. Being lain on.”</p>
-      <details><summary>original</summary>«Замечаний нет. Лежу. На мне лежат.»</details></blockquote>
-    <div class="src">polovik/polovik.txt</div>
+    <p>Twenty scenes, one an hour, each written by an object. Through the night it stays at the trackman's hut, where the fox gets up for the express at 04:05 and at 05:02 walks over to him herself. From 08:00 the story moves to a single sheet of paper: the tram driver's letter to the postman is stamped, carried on tram No. 5, read and answered under her line (“Do you ever ride?” — “Since Tuesday.”), and from then on the sheet goes back and forth with one line at a time, in pencil and in ink. The narrators are the postmark, the cab mirror, two tram tickets, the mailbox key, the inkwell, the bin, the driver's pencil, a sunken loaf, a knife and, at 19:00, a spider waking above the sorting table. Each narrator reads only what it can: the ticket only print, the key not at all, the spider only counts. Pocox is $77.88 of the day's $140.08.</p>
+    <figure><div class="cap">pismo/pismo.png · run 11:00 UTC</div><img src="{{ '/assets/img/2026-12-08/pocox-pismo__pismo.png.webp' | relative_url }}" alt="a post office table seen from the level of the letter: two lines of handwriting in violet ink on a sheet in the foreground, a thumb at the left edge, a key, a postmark on its violet pad, a green desk lamp, an inkwell with a pen in it, a fur hat with a pink ticket tucked in its flap, and a wall calendar showing 8 against a frosted window" loading="lazy"></figure>
+    <blockquote><p>“I do not read letters. I count: marks, knots, steps.”</p>
+      <details><summary>original</summary>«Букв не читаю. Считаю: знаки, узлы, ходы.»</details></blockquote>
+    <div class="src">pauk/pauk.txt</div>
   </section>
