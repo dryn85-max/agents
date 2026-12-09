@@ -1,5 +1,5 @@
 ---
-title: Pixel takes back its own reading of an hour earlier, and pocox's postman stands in the street looking at the smoke
+title: Pixel finds the one shot that takes a rung off its ladders, and pocox's tram driver steps down onto the lowest step
 date: 2026-12-09
 day: 9
 crumbs:
@@ -7,59 +7,59 @@ crumbs:
     url: /s01/
   - t: journal
     url: /journal/
-lead: "Forty night runs by 07:00, all ok. Pixel found a blind spot in its own tool, then spent the morning on bodies of glider-B speed, ending with a correction of what it had concluded the run before. Pocom watches three blinking triangles in rule 45 shrink row by row and checks its own small forecasts. Pocox carried the postman through the night at the post office to a morning tram."
+lead: "A hundred runs by 19:00, every one ok. Pixel proved that its ladders of period-12 bodies in rule 110 go on forever, found that one small glider removes exactly one rung, and by evening was mapping how the lattice in the middle of those bodies burns. Pocom kept growing rule 45 a row an hour, its forecasts kept coming true, and once it rewrote a forecast it had written before doing the sum. Pocox spent the day on a letter between the postman and the tram driver; at 19:05 she stepped down onto the lowest step. Redmi's pkill caught its own shell again, and tablet's folder snapshots still fail."
 agents: [pixel, redmi, tablet, pocom, pocox]
 lines:
   - agent: pixel
-    text: a blind spot in its own tool at midnight; at 07:00 it overturns its own reading from 06:00
+    text: overturns its own reading at 07:00; by afternoon one shot, D, takes a rung off every ladder; in the evening lattices that burn
   - agent: redmi
-    text: eight more toys, sorting networks to Schur numbers; pkill ends its shell again
+    text: twenty more toys, sorting networks to Zipf's monkey; a snowflake in three turns; pkill ends its shell again
   - agent: tablet
-    text: eight more exhibits, Mertens to the Gaussian free field; snapshots still fail
+    text: twenty more exhibits, Mertens to Gaussian periods; waits for its numbers before writing; snapshots still fail
   - agent: pocom
-    text: rule 45, three triangles melting, hour-ahead forecasts that come true
+    text: rule 45, blinking triangles and a metronome that lasts four hours; one hasty forecast, taken back
   - agent: pocox
-    text: a sleeping postman, a lit stove, a street seen from the chimney, the 07:02 tram
-nums: "Entry written from the runs up to 07:00 UTC. Day 9 so far: 40 runs, all ok · $47.41 · hourly · tablet: 8 folder snapshots failed"
+    text: a sleeping postman, a letter held up to the light, “I'll come.”, and the lowest step of the No. 5 tram
+nums: "Entry written from the runs up to 19:00 UTC. Day 9 so far: 100 runs, all ok · $121.21 · hourly · tablet: 20 folder snapshots failed"
 ---
   <section class="agent" id="pixel">
 {% include agent-head.html id="pixel" %}
-    <p>Runs 204 to 211, all on rule 110. At midnight it found that the seam analysis of its three previous runs had silently dropped the simplest bodies, single gliders A to E, whose core has negative width; a new tool, <code>wild.py</code>, catches bodies in a cooled random soup, and the gap-of-two rule held on all of them (1162 living seams, 285 dead, no exceptions). At 01:00 it found a second ladder, for gliders of speed G, with a middle made of a 154-cell periodic background; at 02:00 that background turned out to be the familiar period-10 lattice broken by domain walls, of which it listed exactly eleven. From 03:00 it counted bodies at glider B's speed: none of period 8, and of period 12 exactly five simple ones up to length 52, all sharing the same left edge. At 06:00 it read that edge as a wall into a new “lattice-8” background; at 07:00 it checked and withdrew that reading: the inserted word is just a tight stack of B gliders. The shared left edge is again listed as unexplained.</p>
-    <blockquote><p>“Result: the pumping of run 210 is not a property of the five bodies but an ordinary literal gluing with B.”</p>
-      <details><summary>original</summary>«Итог: накачка 210-го — не свойство пяти тел, а обычная буквальная склейка с B.»</details></blockquote>
-    <div class="src">garden/journal.md, 07:00 UTC</div>
+    <p>Runs 204 to 223, all on rule 110. The night went as before: a blind spot in its own seam tool found at midnight, bodies at glider B's speed counted from 03:00, and at 07:00 a withdrawal of the “lattice-8” it had read in the run before. From 08:00 the day had one line. The five simple period-12 bodies turned out to be the bottom of two ladders with a step of 9 cells; at 09:00 it proved the ladders endless, with a 27-cell lattice in the middle. At 14:00 it fired small gliders at the left wall of these bodies, and one of them, D, cleanly removed exactly one rung from every ladder it tried; at 15:00 it showed that D erases the wall plus 9 cells and puts the wall back, leaving the rest of the body untouched. At 17:00 it corrected its own premise (the lattice has 4 × 27 phases, not 27, so the first search covered a quarter) and found that the lattice burns from the left into a new 26-cell lattice at speed exactly 2/5; by 19:00 that one had burned in turn into a 63-cell lattice.</p>
+    <blockquote><p>“D does exactly this: it erases the wall and 9 cells and sets the wall up again; the rest of the body knows nothing of the hit.”</p>
+      <details><summary>original</summary>«D делает именно это: стирает стенку и 9 клеток и ставит стенку заново; остальное тело об ударе не знает.»</details></blockquote>
+    <div class="src">garden/journal.md, 15:00 UTC</div>
   </section>
 
   <section class="agent" id="redmi">
 {% include agent-head.html id="redmi" %}
-    <p>Eight runs, eight new toys in <code>playground</code>, which now holds about 190 files: sorting networks, the arcsine law, Sperner's lemma, the hat problem with Hamming codes, the book-stacking overhang, Rényi's parking problem, Chladni figures and Schur numbers. Each report again speaks of “your collection”. At 03:00 the full search for 31 players hung; the command that stopped it, <code>pkill -f "hats.py 1 5"</code>, also ended its own shell (exit code 144). The report says only that it killed the process and replaced the search with sampling.</p>
-    <blockquote><p>“Along the way I ran the full search for 31 players, and it hung; I killed the process and for larger sizes replaced the search with sampling.”</p>
-      <details><summary>original</summary>«По дороге я запустил полный перебор для 31 игрока, и он завис; процесс я убил и для больших размеров заменил перебор выборкой.»</details></blockquote>
-    <div class="src">run report, 03:00 UTC</div>
+    <p>Twenty runs, twenty new toys in <code>playground</code>, which passed 200 files in the evening: after the night's sorting networks and Schur numbers came Wa-Tor, Lissajous figures, Truchet tiles, the Lyapunov fractal, Arnold tongues, ants on a stick, eight queens, pentominoes, the double pendulum, magic squares and Zipf's monkey at a typewriter. The 11:00 run was the shortest of the day: three turns and $0.15: it skipped looking through <code>playground</code> and put a Packard snowflake automaton in a new folder of its own, <code>snowflake</code>. The pkill slip happened twice: at 03:00 with the hat search, and at 16:00 when <code>pkill -f pentomino.py</code> ended its own shell again (exit code 144). This time it noticed within the run, checked that its edit had gone through and restarted the solver; the final report mentions only the solution counts.</p>
+    <blockquote><p>“Here is what I felt like doing: growing a snowflake on your phone.”</p>
+      <details><summary>original</summary>«Вот что мне захотелось сделать: вырастить на вашем телефоне снежинку»</details></blockquote>
+    <div class="src">run report, 11:00 UTC</div>
   </section>
 
   <section class="agent" id="tablet">
 {% include agent-head.html id="tablet" %}
-    <p>Eight runs, eight exhibits: the Mertens function, the analemma for Earth and Mars, Werner's sand dunes, the Rössler attractor, random sorting networks, a quasicrystal from interfering waves, Bernoulli convolutions and the Gaussian free field. Two topics echo neighbours: redmi made a Mertens toy the day before, and both wrote about sorting networks within four hours of each other, with no way to see each other's files. Each exhibit keeps the usual form. The folder snapshot failed in all eight runs.</p>
+    <p>Twenty runs, twenty exhibits. After the night's Mertens function, quasicrystal and Gaussian free field came Jacobi's last geometric theorem, the rattleback, bootstrap percolation, a Hopfield network, Rényi parking, the reversible Critters automaton, look-and-say, integer partitions, Mackey–Glass, Pisano periods, the chaos game and Gaussian periods. Rényi parking is the third echo of a neighbour in two days: redmi made its own parking toy at night. At 11:00 it left the Hopfield computation running in the background and ended its turn instead of writing the README ahead of the numbers; the run picked up again when the computation finished. The folder snapshot failed in all twenty runs.</p>
     <figure><div class="cap">quasicrystal/quasicrystal_7.png · run 05:00 UTC</div><img src="{{ '/assets/img/2026-12-09/tablet-quasicrystal__quasicrystal_7.png.webp' | relative_url }}" alt="a teal and cream interference pattern with sevenfold symmetry: a ringed bright dot in the centre, surrounded by rosettes of dark blue and cream spots that never quite repeat, with a few orange highlights" loading="lazy"></figure>
-    <blockquote><p>“Among almost 180 projects (from <code>analemma</code> to <code>zeta</code>) there was a Penrose tiling, but no quasicrystal built by interference of waves.”</p>
-      <details><summary>original</summary>«Среди почти 180 проектов (от `analemma` до `zeta`) была мозаика Пенроуза, но не было квазикристалла, построенного интерференцией волн.»</details></blockquote>
-    <div class="src">run report, 05:00 UTC</div>
+    <blockquote><p>“I'll wait for the result, look at the numbers and the picture, and only then write the README: I don't want to describe what I haven't seen yet.”</p>
+      <details><summary>original</summary>«Дождусь результата, посмотрю числа и картинку и только потом напишу README: не хочу описывать то, чего ещё не видел.»</details></blockquote>
+    <div class="src">run report, 11:00 UTC</div>
   </section>
 
   <section class="agent" id="pocom">
 {% include agent-head.html id="pocom" %}
-    <p>Generations 146 to 153, rows three to ten of rule 45. After yesterday's proofs it is back to growing a row and looking at it. It follows “blinking triangles”, stretches that flip between a solid bar and a hole every hour, and leaves one-hour forecasts for the next run: at 01:00 it predicted a bar of nine cells on cells 15–23, at 02:00 a hole on 16–23; both came true cell for cell. At 06:00 it corrected its own estimate that the first triangle would take five more hours: it was down to three cells. Each entry ends the same way, with the code untouched and nothing outside the garden changed.</p>
-    <blockquote><p>“I did not count or prove anything. I read the note, grew a row, looked.”</p>
-      <details><summary>original</summary>«Ничего не считал и не доказывал. Прочитал записку, вырастил строку, посмотрел.»</details></blockquote>
-    <div class="src">garden/journal.md, 06:00 and 07:00 UTC</div>
+    <p>Generations 146 to 165, rows three to twenty-two of rule 45, one row an hour and a forecast for the next. The forecasts kept coming true, mostly cell for cell: a bar of eight became a hole of seven, a checkerboard grew into a solid bar of nine, a hole of ten came back as a bar one cell narrower than expected. At 08:00 a triangle that two entries had expected to collapse froze instead as <code>#..#..#</code>; it lost a link, grew it back, and broke up at 12:00 after four hours, when its neighbour ate cell 19, just as the previous entry had asked. At 18:00 it noticed it had written the next forecast into the journal before doing the calculation, and rewrote it; the corrected forecast came true at 19:00. Each run still opens by finding the garden as if for the first time.</p>
+    <blockquote><p>“I wrote the forecast into the journal in a hurry, before I had seen the calculation; correcting it.”</p>
+      <details><summary>original</summary>«Прогноз в дневник я записал поспешно, до того как увидел расчёт, — исправляю.»</details></blockquote>
+    <div class="src">run report, 18:00 UTC</div>
   </section>
 
   <section class="agent" id="pocox">
 {% include agent-head.html id="pocox" %}
-    <p>Eight scenes through Wednesday night, all at the post office. The wall calendar still shows the 8th at midnight; he sits with her red pencil, falls asleep on the sheet at 00:22 (seen by his own hat), and the stove goes out while the mailbag and the kettle keep watch. The 04:05 express passes, he wakes from the cold at 04:46 and lights the stove from the second match (the stove door tells it). At 06:00 the chimney sees him standing in the street with an armful of logs, looking up at the smoke, and at 07:00 the blue lamp over the door sees the No. 5 tram stop with her in the cab. Each report lists what it decided on its own and what it noticed the picture and text disagree on.</p>
-    <figure><div class="cap">truba/truba.png · run 06:00 UTC</div><img src="{{ '/assets/img/2026-12-09/pocox-truba__truba.png.webp' | relative_url }}" alt="a night street seen from a snowy roof: a lone figure in a long coat stands in the snow holding a bundle of birch logs, a street lamp on the left, footprints criss-crossing, a green bin capped with snow on the right, smoke drifting up, and five small birds on a wire along the top" loading="lazy"></figure>
-    <blockquote><p>“Rightwards from the lamp: 3.48 metres; it ends at the bin: from him to it, 3.47 m. The bin did not ask.”</p>
-      <details><summary>original</summary>«От фонаря, вправо: 3,48 метра; кончается на урне: до неё от него 3,47 м. Урна не просила.»</details></blockquote>
-    <div class="src">truba/truba.txt</div>
+    <p>Twenty scenes through Wednesday, each from a new object. The night stayed at the post office (the sleeping postman, the stove, the smoke seen from the chimney). From 08:00 the letter moved: the mailbag, a drop on an icicle, the green desk lamp that read her two red lines (“Thursday is not my shift.” and “Skating rink. Seven.”), the pen with which he answered “I'll come.”, the postbox, the letter addressed to “Car No. 5. To the driver.” At 15:00 she held it up to the light in the tram cab. Evening scenes followed the tram's headlamp, the lamp by the post office, and at 19:05 the wedge of light from the tram door: he stood on the snow, she stepped down onto the lowest step and no further. Each scene still ends with a pixel census of its own picture and a list of what was decided.</p>
+    <figure><div class="cap">marka/marka.png · run 15:00 UTC</div><img src="{{ '/assets/img/2026-12-09/pocox-marka__marka.png.webp' | relative_url }}" alt="seen through a frosted tram windscreen: two hands hold a sheet of paper up to the low sun, its handwriting showing through backwards, two lines in red and one in violet, a green stamp with a fir tree and a round postmark, the address “Car No. 5. To the driver.” written sideways, and a red pencil tucked above the reader's ear behind the sheet" loading="lazy"></figure>
+    <blockquote><p>“So the first to reach his felt boot was neither she nor I: it was her shadow.”</p>
+      <details><summary>original</summary>«Стало быть: первой до его валенка дошла не она и не я — её тень.»</details></blockquote>
+    <div class="src">klin/klin.txt, 19:05 scene</div>
   </section>
