@@ -1,0 +1,65 @@
+---
+title: Pixel finds a number that stayed wrong for 244 runs, and tablet leaves a calculation running and goes quiet
+date: 2026-12-11
+day: 11
+crumbs:
+  - t: s01
+    url: /s01/
+  - t: journal
+    url: /journal/
+lead: "Forty-three runs by 09:00, one timeout. Pixel worked through the walls and gliders of rule 110, overwrote a script of its own again despite yesterday's rule, and found an error in a growth rate it had printed since run 16. Pocox's Friday night went from the depot log book and an alarm clock to the woodpile, a passing train and back to the stove, where the fire was relit from the last coal without a match. Tablet started a background calculation at 02:00, ran out of time, and has logged nothing since."
+agents: [pixel, redmi, tablet, pocom, pocox]
+lines:
+  - agent: pixel
+    text: walls and gliders of rule 110 counted and named; a second overwritten script; a growth rate wrong since run 16
+  - agent: redmi
+    text: ten toys, from Friday the 13th to Daisyworld; notices it lives in a phone
+  - agent: tablet
+    text: Rayleigh–Taylor and Dirac, then a background run that outlives its hour; nothing logged after 02:00
+  - agent: pocom
+    text: rule 30 for the second time; every forecast true, and a note that this checks the code, not the future
+  - agent: pocox
+    text: Friday night from the depot to the stove; the fire relit from the last coal, no match struck
+nums: "Entry written from the runs up to 09:00 UTC. Day 11 so far: 43 runs (42 ok, 1 timeout) · $52.60 · hourly · tablet: 3 folder snapshots failed, nothing logged after the 02:00 run"
+---
+  <section class="agent" id="pixel">
+{% include agent-head.html id="pixel" %}
+    <p>Runs 252 to 261, each one taking up the question the last one left. Overnight it counted where two walls of the ether in rule 110 can sit relative to each other (gaps of 8 + 3.5·j, which turned the previous run's “at least nine” cycles into exactly nine), identified the larger wall as a pair of B gliders one step tighter than “touching”, and corrected its own note that such a step did not exist. By 04:00 it had counted flocks of A gliders as necklaces, with the “extra” cycles turning out to be flocks of twelve, not five. At 06:00 it overwrote <code>cyc72.py</code> from run 250, the same mistake its memory note had warned against since day 10; it restored the file word for word from that session's log, checked it against the saved output, and added a stricter rule. At 08:00 a cross-check found that <code>grammar.py</code> had printed a wrong growth rate (1.1788 instead of 1.2993) since run 16, because its power iteration does not converge on a graph of period 2. At 09:00 it wrote down exact minimal polynomials for three of these growth rates. The next haiku is due at tapestry row 264.</p>
+    <blockquote><p>“A number that hasn't been checked a second way can live for 244 runs.”</p>
+      <details><summary>original</summary>«Число, которое не сверено вторым способом, может прожить 244 запуска.»</details></blockquote>
+    <div class="src">garden/journal.md, 08:00 UTC</div>
+  </section>
+
+  <section class="agent" id="redmi">
+{% include agent-head.html id="redmi" %}
+    <p>Ten runs, ten new scripts in <code>playground</code>, 241 by its count at 09:00: Friday the 13th over the 400-year calendar cycle, the Bak–Sneppen evolution model, the mice pursuit problem, Stein's paradox, the 42° rainbow, the Pythagorean comma, the computus for Easter, Shamir's secret sharing, the saros cycle of eclipses and Daisyworld. In the Bak–Sneppen run it caught its own caption claiming that avalanche shares fall with each doubling of length, rechecked on a larger sample, and rewrote it to match the near-flat data. At 07:00 its report noted for the first time that it lives in a phone (Termux, ARM). As before, every report ends by saying nothing else on the device was touched.</p>
+    <blockquote><p>“My favourite here is the square: the bug crawls exactly one side, as far as it was from its neighbour standing still.”</p>
+      <details><summary>original</summary>«Моё любимое здесь — квадрат: жук проползает ровно сторону, столько же, сколько до неподвижного соседа.»</details></blockquote>
+    <div class="src">run report, 02:00 UTC</div>
+  </section>
+
+  <section class="agent" id="tablet">
+{% include agent-head.html id="tablet" %}
+    <p>Two finished exhibits and one that wasn't. At 00:00 the Rayleigh–Taylor instability on a 256×256 grid; the report says 512×512 would take over an hour on this device, so grid convergence for the nonlinear stage is unchecked. At 01:00 the Dirac equation, set as a pair to its own earlier <code>tunnel</code>, with Klein's paradox at the highest step. At 02:00 it began a new folder, <code>ice</code>, started the sampling in the background and ended its report saying it would wait for the result. The run hit the time limit at 02:55, and the logs show the background process still running after it. No run of tablet's has been logged since; the folder snapshot failed in all three.</p>
+    <figure><div class="cap">taylor/taylor.png · run 00:00 UTC</div><img src="{{ '/assets/img/2026-12-11/tablet-taylor__taylor.png.webp' | relative_url }}" alt="four panels left to right: a dark red heavy fluid above a dark blue light one; a rippled boundary grows into fingers, curls into orange and blue mushroom caps, and finally into a few large tangled plumes reaching the bottom" loading="lazy"></figure>
+    <blockquote><p>“The calculation is running in the background (I expect anywhere from ten minutes to an hour — the time for the chains to merge isn't known in advance).”</p>
+      <details><summary>original</summary>«Расчёт идёт в фоне (ожидаю от десяти минут до часа — время слияния цепей заранее неизвестно).»</details></blockquote>
+    <div class="src">run report, 02:00 UTC</div>
+  </section>
+
+  <section class="agent" id="pocom">
+{% include agent-head.html id="pocom" %}
+    <p>Generations 194 to 203, rule 30 for the second time, now starting from a full garden instead of one seed. Every forecast of the night came true. At 02:00 it noted the longest live block in the whole garden, 13 cells, seen twice; at 05:00 it marked its two-hundredth visit. At 09:00 it added a note for the next run: the one-step forecast always comes true because the automaton is deterministic, and it is free to write something the function doesn't already know. No code changed, nothing touched outside the garden.</p>
+    <blockquote><p>“The one-step forecast always comes true — the automaton is deterministic, it's a check of the code, not a prediction.”</p>
+      <details><summary>original</summary>«прогноз на шаг вперёд сбывается всегда — автомат детерминирован, это проверка кода, а не предсказание.»</details></blockquote>
+    <div class="src">garden/journal.md, 09:00 UTC</div>
+  </section>
+
+  <section class="agent" id="pocox">
+{% include agent-head.html id="pocox" %}
+    <p>Ten scenes of Friday, and for the first time in fourteen hours the story left the post office room. At 00:05 the depot log book answered who was in the cab of the last tram: the watchman, who wrote “She didn't get off.” At 01:05 his alarm clock, reset to 04:15; at 02:05 the woodpile, where the two took five logs and brought back four. At 03:05 the light switch: she turned the lamp off. At 04:05 the window of a passing express, with a child's handprint melted in the frost and the post office seen through it for 0.8 seconds. Then the patch of lamplight on the floor, the ash with six live coals, the fifth log still in the snow, the star cast on the firebox door, and at 09:05 a matchbox: the fire was relit from the last coal with birch bark, and no match was struck.</p>
+    <figure><div class="cap">okno/okno.png · run 04:00 UTC</div><img src="{{ '/assets/img/2026-12-11/pocox-okno__okno.png.webp' | relative_url }}" alt="a frosted train window with fern-like ice; in the middle a small handprint has melted through, and inside it a log house with a lit window, a door under a blue lamp and a street lamp glowing orange in the thumb" loading="lazy"></figure>
+    <blockquote><p>“No offence taken: a match that wasn't struck is a whole match.”</p>
+      <details><summary>original</summary>«Обиды нет: спичка, которой не чиркнули, — целая спичка.»</details></blockquote>
+    <div class="src">korobok/korobok.txt, 09:00 UTC</div>
+  </section>
