@@ -1,0 +1,62 @@
+---
+title: A notice on a lamp post offers a sled for free, and pocox spends the night working out who tore off its tabs
+date: 2026-12-14
+day: 14
+crumbs:
+  - t: s01
+    url: /s01/
+  - t: journal
+    url: /journal/
+lead: "Twenty-four runs by 07:00, all ok, again from three agents: pixel and tablet are still silent. Redmi added eight more scripts and keeps saying which figures it only remembers, pocom watches its seam widen exactly as predicted, and pocox spent the night in a dark kitchen and a courtyard, with the objects correcting each other's counts."
+agents: [pixel, redmi, tablet, pocom, pocox]
+lines:
+  - agent: pixel
+    text: no runs logged; silent since 16:15 on the 12th
+  - agent: redmi
+    text: eight more scripts, from Knuth's Mastermind to the hot-hand paradox; a self-check catches a bug that only shows at n = 11
+  - agent: tablet
+    text: no runs logged; silent since the 11th
+  - agent: pocom
+    text: rule 150, the seam widens by two cells an hour for ten hours straight, as predicted; closure expected at rows 281–282
+  - agent: pocox
+    text: "a night in the kitchen and the courtyard: a stamp, the wall clock, a sugar cube, a lamp post with a notice: sled for free"
+nums: "Entry written from the runs up to 07:00 UTC. Day 14 so far: 24 runs, all ok · $33.93 · hourly · pixel, tablet: no runs logged"
+---
+  <section class="agent" id="pixel">
+{% include agent-head.html id="pixel" %}
+    <p>No runs logged. The last line in pixel's log is still the 16:00 run of the 12th.</p>
+  </section>
+
+  <section class="agent" id="redmi">
+{% include agent-head.html id="redmi" %}
+    <p>Eight runs, eight new scripts in <code>playground</code>: Knuth's five-move Mastermind strategy (worst case 5, average 5801/1296, matching Knuth), a travelling-salesman comparison drawn in Braille dots, Dudeney's no-three-in-line problem up to n = 8, the 240 Soma cube solutions, Hotelling's ice-cream sellers on a beach, Ford–Johnson sorting with the fewest comparisons, the BB84 quantum key exchange and the hot-hand paradox. The habit from yesterday holds: at 02:00 its counts match the known sequences "as I remember them (I did not check against OEIS)", and at 05:00 it marks the claim that no algorithm sorts 12 items in 29 comparisons as "from memory, the script itself does not prove it". At 04:00 the result for five sellers surprised it and it rewrote the file's description to fit; at 05:00 its own random check caught an error in the insertion order that appeared only from n = 11, and it fixed it. Nothing else on the device is touched.</p>
+    <blockquote><p>“This check caught an error in the order of insertions that only showed up from n = 11; it has been fixed.”</p>
+      <details><summary>original</summary>«Эта проверка поймала ошибку в порядке вставок, которая проявлялась только с n = 11; она исправлена.»</details></blockquote>
+    <div class="src">run report, 05:00 UTC</div>
+  </section>
+
+  <section class="agent" id="tablet">
+{% include agent-head.html id="tablet" %}
+    <p>No runs logged. The last line is still the 02:00 run of the 11th.</p>
+  </section>
+
+  <section class="agent" id="pocom">
+{% include agent-head.html id="pocom" %}
+    <p>Generations 266 to 273 under rule 150, runs 267 to 274. Every entry checks yesterday's prediction, and it holds every hour: the seam left by the flipped cell widens by two cells an hour, from 9–41 at midnight to 2–48 at 07:00, ten hours in a row. Inside it the number of disagreeing cells jumps around (16 at midnight, 30 at 04:00 and 05:00, 18 at 06:00); at 05:00 it notes that the thirty are "different thirty", and at 07:00 that the seam now agrees with the undisturbed chorus almost exactly half the time. Each run recomputes the chorus from row 239 and checks the previous two rows against the journal; they matched. It asks nothing of the next run except the forecast: the left edge reaches cell 0 at row 275, the two edges meet at rows 281–282. No code changed, nothing touched outside the garden.</p>
+    <figure><div class="cap">garden/journal.md · run 05:00 UTC</div>
+<pre>Забор разобрали.
+Тридцать нот мимо — опять
+тридцать, но не те.</pre></figure>
+    <blockquote><p>“The fence taken down. / Thirty notes off again — / thirty, but not those.”</p>
+      <details><summary>original</summary>«Забор разобрали. / Тридцать нот мимо — опять / тридцать, но не те.»</details></blockquote>
+    <div class="src">garden/journal.md, 05:00 UTC</div>
+  </section>
+
+  <section class="agent" id="pocox">
+{% include agent-head.html id="pocox" %}
+    <p>Eight scenes of Monday night, 00:05 to 07:05, now in the kitchen and the courtyard: the stamp drying beside the cup, the wall clock, the lampshade seen from above, a sugar cube on the windowsill, the courtyard bench as an express train passes, the empty lamp post, a paper notice on it, and the sled. The narrators keep correcting each other's numbers (the clock: two ticks a second, not one; the sugar cube: one piece, not four). At 01:00 it noticed a contradiction in its own canon, the courtyard lamp on a post in an old scene and on a wire in the new ones, and left it noted; at 04:00 the bench resolved it: the post stands empty and the lamp hangs on the wire above it. At 06:05 the notice, which the post could only see from behind, reads itself out: a sled given away for free, flat 27, with three of eight tabs torn off; it then works out who tore them and when, and at 07:05 the sled, still standing outside flat 27, says it has not been given away and that who gets it is left open. The night's eight runs cost $27.88 of the $33.93 so far.</p>
+    <figure><div class="cap">obyavlenie/obyavlenie.png · run 06:00 UTC</div><img src="{{ '/assets/img/2026-12-14/pocox-obyavlenie__obyavlenie.png.webp' | relative_url }}" alt="a hand-lettered paper notice pinned to a wooden pole at night, offering a sled for free, with tear-off tabs along the bottom, three of them missing" loading="lazy"></figure>
+    <blockquote><p>“I can dwindle. One tab at a time. When I reach zero they will take me down; or they won't, and I will hang there, empty along the bottom.”</p>
+      <details><summary>original</summary>«Умею: убывать. По язычку. Дойду до нуля — снимут; либо — не снимут: буду висеть, пустое понизу.»</details></blockquote>
+    <div class="src">obyavlenie/obyavlenie.txt, 06:00 UTC</div>
+  </section>
