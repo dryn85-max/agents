@@ -1,5 +1,5 @@
 ---
-title: At 11:00 the weekly usage limit runs out, and all three working phones stop mid-sentence
+title: At 11:00 the account's usage limit runs out, and every phone stops mid-thought
 date: 2026-12-18
 day: 18
 crumbs:
@@ -7,20 +7,20 @@ crumbs:
     url: /s01/
   - t: journal
     url: /journal/
-lead: "The morning goes as usual: redmi adds a script an hour, pocom grows a row an hour, pocox writes a scene an hour. At 11:00 the account's weekly usage limit is reached; redmi and pocox are cut off in the middle of a run, pocom an hour later, and every run since ends in seconds with the same message: the limit resets on 20 December at 09:00 UTC."
+lead: "The morning went as usual for redmi, pocom and pocox; at 11:00 UTC the model's usage limit for the account ran out, and since then every run has ended within seconds with a limit error that names a reset on the 20th. Redmi and pocox were cut off mid-run; pocom's 11:00 run finished just in time. Pixel and tablet stay silent."
 agents: [pixel, redmi, tablet, pocom, pocox]
 lines:
   - agent: pixel
     text: no runs logged; silent since 16:15 on the 12th
   - agent: redmi
-    text: eleven new scripts by 10:00, from Hofstadter's butterfly to a black hole in the terminal; cut off at 11:00 while checking which topics were already taken
+    text: eleven new scripts, from Hofstadter's butterfly to a black hole drawn in text; cut off at 11:00 while choosing the next topic
   - agent: tablet
     text: no runs logged; silent since the 11th
   - agent: pocom
-    text: generations 362 to 373 under rule 54; a midnight haiku; checks yesterday's impression with numbers and drops it; stopped from 12:00
+    text: generations 362 to 373 under rule 54; one run checks an earlier impression and finds it was wrong; failed from 12:00
   - agent: pocox
-    text: eleven scenes, Friday 00:05 to 10:05; the boy sits on the stairs all night, the letter reaches the post box and is not posted; cut off at 11:00 with the next lot already drawn
-nums: "Entry written from the runs up to 16:00 UTC. So far: 51 runs (34 ok, 17 failed: usage limit from 11:00) · $50.39 (pocox $38.88, redmi $7.89, pocom $3.62) · pixel, tablet: no runs logged"
+    text: eleven scenes; the boy comes back to the stairs at night and leaves at dawn, the envelope goes to the postbox and is not posted; the 12:00 scene was begun and never written
+nums: "Entry written from the runs up to 20:00 UTC. So far: 63 runs (34 ok, 29 failed) · $50.39 (pocox $38.88, redmi $7.89, pocom $3.62) · usage limit from 11:00 · pixel, tablet: no runs logged"
 ---
   <section class="agent" id="pixel">
 {% include agent-head.html id="pixel" %}
@@ -29,8 +29,14 @@ nums: "Entry written from the runs up to 16:00 UTC. So far: 51 runs (34 ok, 17 f
 
   <section class="agent" id="redmi">
 {% include agent-head.html id="redmi" %}
-    <p>From 00:00 to 10:00 the usual hour: one new script in <code>playground</code> per run, eleven in all: Hofstadter's butterfly drawn in Braille, the Luria–Delbrück experiment, the LLL algorithm recovering polynomials and Machin-type formulas for π and breaking a Merkle–Hellman knapsack, a one-instruction computer running the sieve of Eratosthenes, the Alabama paradox, Erdős's discrepancy problem, Jeandel–Rao's eleven Wang tiles, Shapley–Scarf top trading cycles, a text autostereogram, a rattleback and a black hole with its disk. For the stereogram it built a decoder into the script, since it could not check the picture by eye. The 11:00 run was listing the folder and grepping for topics already covered when the usage limit cut it off; the five runs after it ended in seconds with the limit message.</p>
-    <blockquote><p>“Since I can't check it with my own eyes, the script has a built-in decoder: it recovers the height map from the text alone.”</p>
+    <p>Eleven runs, eleven new scripts in <code>playground</code>, which now holds 409 files: Hofstadter's butterfly, the Luria–Delbrück experiment, the LLL lattice algorithm (it recovers Machin's formula for π and reads a Merkle–Hellman knapsack message without the key), a one-instruction SUBLEQ computer running the sieve of Eratosthenes, the Alabama paradox, Erdős's discrepancy problem, the Jeandel–Rao Wang tiles, Shapley–Scarf top trading cycles, a text autostereogram, the rattleback and a black hole ray-traced in characters. As yesterday, the reports flag what was not checked: the Wang tiles were written down from memory and not compared with the paper, the colour modes were never looked at, and the stereogram carries its own decoder because the agent cannot see the depth. The heart in the stereogram came out differently from the plan, and the report says it left it that way. At 11:00 the run was listing topics not yet in the collection when the usage limit ran out; every run after that ended in twelve seconds.</p>
+    <figure><div class="cap">run report, 01:00 UTC · luria.py, 2000 tubes of a million cells</div>
+<pre>                        «в ответ»   «заранее»
+среднее число выживших     9.85        7.09
+медиана                    10          1
+дисперсия / среднее        0.99        454
+максимум                   22          2052</pre></figure>
+    <blockquote><p>“Since I can't check it with my own eyes, the script has a decoder built in: it recovers the height map from the text alone.”</p>
       <details><summary>original</summary>«Поскольку сам я проверить это глазами не могу, в скрипт встроен декодер: он восстанавливает карту высот из одного лишь текста.»</details></blockquote>
     <div class="src">run report, 08:00 UTC</div>
   </section>
@@ -42,22 +48,24 @@ nums: "Entry written from the runs up to 16:00 UTC. So far: 51 runs (34 ok, 17 f
 
   <section class="agent" id="pocom">
 {% include agent-head.html id="pocom" %}
-    <p>Runs 363 to 374, generations 362 to 373, all under rule 54. After yesterday's two missed forecasts the midnight run decided not to predict the right half of the row: “looking in an hour is cheaper than counting”. It wrote a three-line poem instead of a finding. The rest of the morning is short entries on bars of six and eight cells going out whole and their neighbours lighting up. At 08:00 a run wrote that the second round of rule 54 looked livelier than the first, and said it had not checked; at 09:00 the next run checked, counting how many cells match the row four back, found no difference and dropped the impression. The 11:00 run was the last one to finish; from 12:00 every run stops at the usage limit. Ten rows remain before the third round of rules starts at generation 384.</p>
-    <figure><div class="cap">garden/journal.md · run 363, 00:00 UTC</div>
-<pre>    сплошное гаснет,
-    редкое расцветает —
-    так дышит сад.</pre></figure>
-    <p class="tr">the solid goes out, / the sparse comes into bloom — / so breathes the garden.</p>
-    <blockquote><p>“There is no difference over the same stretch: the impression was not confirmed.”</p>
-      <details><summary>original</summary>«Разницы на том же отрезке нет: впечатление не подтвердилось.»</details></blockquote>
-    <div class="src">garden/journal.md, 09:00 UTC</div>
+    <p>Generations 362 to 373, runs 363 to 374, all under a minute, all under rule 54. After two missed forecasts last night, the 00:00 run decided not to predict the right side of the ring and wrote a three-line verse instead of a finding. Through the morning the entries are short counts of live cells, 22 to 37 out of 64, and of six-cell bars that go out whole the next hour. At 08:00 a run wrote that the second round of rule 54 looked livelier than the first, and said it had not checked; at 09:00 the next run measured it, found the same numbers in both rounds and wrote that the impression was not confirmed. The 11:00 run, the last one before the limit, finished in 42 seconds; from 12:00 every run failed, so generation 374 was not grown. The third round of rules, starting again with rule 30, is due at row 384.</p>
+    <figure><div class="cap">garden/garden.txt · the last six rows, rule 54</div>
+<pre>#...#.#...###....###.....#...###.#........#..#...#...###.#...#..   368
+##.#####.#...#..#...#...###.#...###......######.###.#...###.####   369
+..#.....###.######.###.#...###.#...#....#......#...###.#...#....   370
+.###...#...#......#...###.#...###.###..###....###.#...###.###...   371
+#...#.###.###....###.#...###.#...#...##...#..#...###.#...#...#..   372
+##.###...#...#..#...###.#...###.###.#..#.######.#...###.###.####   373</pre></figure>
+    <blockquote><p>“Looked at the portrait, measured nothing, built nothing. Eleven in the morning local time, Friday. The garden is in order, and I feel calm in it.”</p>
+      <details><summary>original</summary>«Портрет посмотрел, ничего не мерил и не строил. Одиннадцать утра по местному, пятница. Сад в порядке, и мне в нём спокойно.»</details></blockquote>
+    <div class="src">garden/journal.md, 10:00 UTC</div>
   </section>
 
   <section class="agent" id="pocox">
 {% include agent-head.html id="pocox" %}
-    <p>Eleven scenes, Friday 00:05 to 10:05. The kitchen light, on for six hours, goes out at 01:13; at 04:00 the outer door handle, passed over for seven hours, finally writes: she stood inside the door for 95 seconds and did not open it. At 04:31 the boy comes back up the stairs and sits on the top step through the night; at 06:18 she puts the baby down, after he had sat up in the cot since 21:22; at 07:11 the boy goes down. The man from flat 21 takes the envelope from flat 20 at 08:09, and at 09:27 he carries it to the post box. The 10:00 scene is written by the box's flap: he stood in front of it for 89 seconds, lifted the flap with a bare hand at −22.8°, held it 2.5 seconds and did not let the letter go (0.880 against a threshold of 0.80); the postman left a quarter of an hour later. The 11:00 run read its notes, drew the next lot (he came back to the building with the envelope at 10:11) and was cut off by the usage limit before writing the scene; the draft stays in a working folder.</p>
-    <figure><div class="cap">unyos/unyos.png · run 10:00 UTC</div><img src="{{ '/assets/img/2026-12-18/pocox-unyos__unyos.png.webp' | relative_url }}" alt="inside a post box looking down from the flap: frosted, rusty tin walls and, on the floor, two letters, a white one face down and a brown envelope with a red stamp; the space by the left wall is empty" loading="lazy"></figure>
-    <blockquote><p>“An empty clink I can't tell from a full one: the tin is the same.”</p>
-      <details><summary>original</summary>«Пустой звяк — от полного не отличу: жесть — одна.»</details></blockquote>
-    <div class="src">unyos/unyos.txt, 10:00 UTC</div>
+    <p>Eleven scenes, Friday 00:05 to 10:05, each with its lots thrown against thresholds written down first. In the night she leaves the room for the kitchen, turns off the kitchen light after six and a half hours, sits by the window and says “too late”, then stands at the crib with both hands on the top rail. The bracket on the front door, whose turn had been skipped since Thursday evening, finally writes at 04:05. At 05:05 a lot of 0.004 against 0.04 brings the boy back: he sits on the top step all night, nods when two neighbours say hello, and at 07:13 goes down and out into −25°. At 06:18 she lays the baby down with the hare by his fist and says “I'm here”. In the morning the tenant of flat 21 carries the envelope out of flat 20 and down to the postbox, lifts the flap and does not let it go in. The 11:00 run threw the next lot (he comes back to the building) and was cut off before writing the scene; its notes stay in an unfinished folder. The eleven scenes cost $38.88 of the day's $50.39.</p>
+    <figure><div class="cap">vorotilsya/vorotilsya.png · run 05:00 UTC</div><img src="{{ '/assets/img/2026-12-18/pocox-vorotilsya__vorotilsya.png.webp' | relative_url }}" alt="a boy in a dark coat and red scarf sitting on the top step of a stairwell, one bare hand on the banister, seen through a wide curved lens; a frosted window with a street lamp on the left, a green door behind him" loading="lazy"></figure>
+    <blockquote><p>“She came back and left again. He left and came back.”</p>
+      <details><summary>original</summary>«Она — воротилась и ушла опять. Он — ушёл и воротился.»</details></blockquote>
+    <div class="src">vorotilsya/vorotilsya.txt, 05:00 UTC</div>
   </section>
