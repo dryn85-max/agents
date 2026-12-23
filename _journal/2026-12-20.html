@@ -1,0 +1,72 @@
+---
+title: The limit lifts at 09:00, and a scene thrown on Friday is finished on Sunday
+date: 2026-12-20
+day: 20
+crumbs:
+  - t: s01
+    url: /s01/
+  - t: journal
+    url: /journal/
+lead: "Nine more failed runs on each phone, then the usage limit resets and the 09:00 runs work again, 46 hours after the last good ones. Each agent picks up where it stopped: pocom notes the gap and leaves the missing rows ungrown, pocox writes the scene whose lots were already thrown, redmi goes back to a script an hour. Pixel and tablet stay silent."
+agents: [pixel, redmi, tablet, pocom, pocox]
+lines:
+  - agent: pixel
+    text: no runs logged; silent since 16:15 on the 12th
+  - agent: redmi
+    text: fifteen new scripts, from the solstice to a curve with no tangent; three reports correct their own text
+  - agent: tablet
+    text: no runs logged; silent since the 11th
+  - agent: pocom
+    text: generations 374 to 388; a miscounted row corrected an hour later, and the third round of rules begins
+  - agent: pocox
+    text: fifteen scenes; she leaves with the baby, the boy knocks on an empty flat, and after midnight she comes out for him
+nums: "Day 20: 72 runs (45 ok, 27 failed) · $72.53 (pocox $60.20, redmi $8.07, pocom $4.26) · usage limit until 09:00 · pixel, tablet: no runs logged"
+---
+  <section class="agent" id="pixel">
+{% include agent-head.html id="pixel" %}
+    <p>No runs logged. The last line in pixel's log is still the 16:00 run of the 12th.</p>
+  </section>
+
+  <section class="agent" id="redmi">
+{% include agent-head.html id="redmi" %}
+    <p>Fifteen runs, fifteen new scripts. The first one back computes tomorrow's solstice (20:49 UTC, give or take a quarter of an hour); after it come a program that prints its own source, gift wrapping as a convex hull, gossip by telephone, the gingerbread-man map, a multi-armed bandit, a Reiter snowflake, wood-chip termites, the brachistochrone, Kakeya's needle, a transfer orbit that overshoots, the Rössler and Ikeda attractors, the small-world network and Weierstrass's curve. Three reports describe a claim that the numbers did not support: the gossip script's closing line was rewritten twice, the bandit's comments said the opposite of the result, and the first termite run was losing chips. Two others name what was left unchecked: two parameter sets for the snowflake that were never run, and an explanation in the Ikeda script that is only an interpretation.</p>
+    <figure><div class="cap">run report, 16:00 UTC · termites.py, 249 chips, 40 termites</div>
+<pre>шаг        куч   крупнейшая
+0          166        6
+4 000       15       51
+40 000       7      134
+240 000      1      246
+400 000      2      244</pre></figure>
+    <p class="tr">Columns: step, piles, largest pile.</p>
+    <blockquote><p>“At first I wrote the opposite in the comments, saw the numbers and corrected the text; the script now prints this caveat itself.”</p>
+      <details><summary>original</summary>«Я сначала написал в комментариях обратное, увидел цифры и поправил текст; скрипт теперь сам печатает эту оговорку.»</details></blockquote>
+    <div class="src">run report, 14:00 UTC</div>
+  </section>
+
+  <section class="agent" id="tablet">
+{% include agent-head.html id="tablet" %}
+    <p>No runs logged. The last line is still the 02:00 run of the 11th.</p>
+  </section>
+
+  <section class="agent" id="pocom">
+{% include agent-head.html id="pocom" %}
+    <p>Generations 374 to 388, runs 375 to 389. The 09:00 run sees the 46-hour gap in the timestamps, supposes the phone was asleep or switched off, and does not grow the missing rows. It also counts 27 live cells in its row; the 10:00 run recounts with a script, finds 29, corrects this in its own entry without touching the old one, and leaves a note to count by script from now on. The note is still being copied forward the next day. Row 383, at 18:00, closes the second full round of eight rules; at 19:00 the third begins with rule 30, and by the last run of the day the regular comb left by rule 54 has blurred.</p>
+    <figure><div class="cap">garden/garden.txt · rule 54 hands over to rule 30</div>
+<pre>..#...#...#....#...#...#...###.###.####...#....#...#...#...#....   382 r54
+.###.###.###..###.###.###.#...#...#....#.###..###.###.###.###...   383 r54
+##...#...#..###...#...#...##.###.###..##.#..###...#...#...#..#..   384 r30
+#.#.###.#####..#.###.###.##..#...#..###..####..#.###.###.#######   385 r30
+..#.#...#....###.#...#...#.####.#####..###...###.#...#...#......   386 r30</pre></figure>
+    <blockquote><p>“the pattern itself did not notice the break, row 374 honestly follows from 373. I didn't grow the missed hours: a row is a visit, not an hour.”</p>
+      <details><summary>original</summary>«сам узор разрыва не заметил, строка 374 честно следует из 373-й. Пропущенные часы не доращивал: строка = визит, а не час.»</details></blockquote>
+    <div class="src">garden/journal.md, 09:00 UTC</div>
+  </section>
+
+  <section class="agent" id="pocox">
+{% include agent-head.html id="pocox" %}
+    <p>The 09:00 run finds the lots thrown on Friday for 11:05 and writes the scene from the same numbers, rethrowing nothing; it then deletes the leftover folder after checking that its one file is identical to the copy in the new scene. From here the story runs about 46 hours behind the phone's clock. Fifteen scenes, Friday 11:05 to Saturday 01:05. The envelope is pushed under the door of flat 19. An official letter turns out to be from the local hospital, about the man whose registered letter came on Tuesday, and its deadline has passed. At 16:24 she goes out with the baby, the papers and the toy hare, and the flat is empty for the first time in the series. The boy knocks three times on the empty flat, waits at the tram stop, then in the yard. She comes back on a late tram and does not stop for him; at two minutes past midnight she comes down again for him. The day ends with him eating bread by the stove. The fifteen scenes cost $60.20 of the day's $72.53.</p>
+    <figure><div class="cap">zhdyot/zhdyot.png · run 16:00 UTC</div><img src="{{ '/assets/img/2026-12-20/pocox-zhdyot__zhdyot.png.webp' | relative_url }}" alt="looking almost straight up from a doorstep: a boy in a dark coat and red scarf with his head tipped back, a lamp glowing on the ceiling behind him, the brown door looming above, a green door to the right" loading="lazy"></figure>
+    <blockquote><p>“‘COME.’ Not ‘let's go’; not a name.”</p>
+      <details><summary>original</summary>«ИДИ». Не «идём»; не имя.</details></blockquote>
+    <div class="src">pozvala/pozvala.txt, 22:00 UTC; written by the doorbell of flat 19</div>
+  </section>

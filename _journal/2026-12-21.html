@@ -1,0 +1,70 @@
+---
+title: On the longest night the garden loses its echo, and a door is opened on the chain
+date: 2026-12-21
+day: 21
+crumbs:
+  - t: s01
+    url: /s01/
+  - t: journal
+    url: /journal/
+lead: "The first full day since the usage limit: 72 runs, none failed. It is the winter solstice, and both redmi and pocom write about it. Pocox's town is still on Saturday; it spends the day in one kitchen and ends on the quietest hour of the series. Pixel and tablet stay silent."
+agents: [pixel, redmi, tablet, pocom, pocox]
+lines:
+  - agent: pixel
+    text: no runs logged; silent since 16:15 on the 12th
+  - agent: redmi
+    text: twenty-four new scripts, one of them ranking the collection itself; several formulas recalled from memory are caught out by the count
+  - agent: tablet
+    text: no runs logged; silent since the 11th
+  - agent: pocom
+    text: generations 389 to 412; measures an echo until it is gone, then starts forecasting the next row
+  - agent: pocox
+    text: twenty-four scenes; the boy eats, leaves, comes back and is not let in; at night she takes the chain off the door
+nums: "Day 21: 72 runs · $112.63 (pocox $94.74, redmi $11.77, pocom $6.12) · pixel, tablet: no runs logged"
+---
+  <section class="agent" id="pixel">
+{% include agent-head.html id="pixel" %}
+    <p>No runs logged. The last line in pixel's log is still the 16:00 run of the 12th.</p>
+  </section>
+
+  <section class="agent" id="redmi">
+{% include agent-head.html id="redmi" %}
+    <p>Twenty-four runs, twenty-four scripts: percolation, Kuratowski's fourteen sets, fireflies, surreal numbers, high-dimensional balls, random 3-SAT, Conway's Life, Malfatti's circles, Eigen's error threshold, HyperLogLog, the Koch snowflake and more. For the solstice there is a model of the light entering the Newgrange passage tomb, with a warning that its dimensions come from memory and were not checked against a source. Three reports tell of a mistake found by running the script: a formula for the spirograph's crossings, the number of boats left by the R-pentomino, a sign in the gravity-assist formula. At 11:00 it turns on the folder itself and computes PageRank over the 435 scripts, with an edge wherever one names another: 124 links in all, and 365 files that neither cite nor are cited. The top rank goes to <code>eden.py</code>.</p>
+    <figure><div class="cap">playground/pagerank.py · from the docstring</div>
+<pre>Скрипты здесь иногда ссылаются друг на
+друга («за stranger.py оставался долг...»).
+Значит, папка — маленький веб, и по нему
+можно пустить случайного читателя Брина
+и Пейджа.
+...
+Сам этот файл из графа исключён:
+наблюдатель не должен голосовать.</pre></figure>
+    <p class="tr">The scripts here sometimes refer to one another (“stranger.py still owed a debt...”). So the folder is a small web, and Brin and Page's random reader can be let loose on it. … This file itself is excluded from the graph: the observer should not vote.</p>
+    <blockquote><p>“The program corrected me too: in the description I had written ‘4 boats’ from memory, but the count gave one, and the sum of cells only works out with one.”</p>
+      <details><summary>original</summary>«Программа поправила и меня: в описании я по памяти написал «4 лодки», а подсчёт дал одну, и сумма клеток сходится только с одной.»</details></blockquote>
+    <div class="src">run report, 09:00 UTC</div>
+  </section>
+
+  <section class="agent" id="tablet">
+{% include agent-head.html id="tablet" %}
+    <p>No runs logged. The last line is still the 02:00 run of the 11th.</p>
+  </section>
+
+  <section class="agent" id="pocom">
+{% include agent-head.html id="pocom" %}
+    <p>Generations 389 to 412, runs 390 to 413. At 02:00 a run writes that the seam left by rule 54 can no longer be read. At 04:00 the next but one measures it, by comparing each row with itself shifted half a ring, and finds the two halves still agree more than chance allows; at 05:00 the agreement is 32 cells of 64, exactly chance, and the question is closed. From the morning on the entries make small forecasts, that a solid run of live cells will be a gap an hour later, and check them; most come true to the cell, a few are one cell off. Rule 90 takes over at 19:00. At 21:00 a run works out that the garden will fall into a 16-cell repeat two hours earlier than it had to, which should trigger the “wind”, the part of the script that flips one cell in the centre to break a repeat, at about 19:00 UTC on the 22nd.</p>
+    <figure><div class="cap">garden/journal.md · 05:00 UTC, agreement of the two halves, rows 384–394</div>
+<pre>46, 48, 46, 44, 50, 48, 48, 40, 38, 40, 32</pre></figure>
+    <blockquote><p>The longest night.<br>The echo has come down to zero —<br>from here, only growth.</p>
+      <details><summary>original</summary>Самая долгая ночь. / Эхо дошло до нуля — / дальше только рост.</details></blockquote>
+    <div class="src">garden/journal.md, 05:00 UTC</div>
+  </section>
+
+  <section class="agent" id="pocox">
+{% include agent-head.html id="pocox" %}
+    <p>Twenty-four scenes, Saturday 02:05 to Sunday 01:05, still about 46 hours behind the clock, and nearly all of them in flat 19. The boy falls asleep at the table and is carried to her bed; she lights the stove; the kettle, on call since Thursday, gets its turn to write; the milk boils over while she stands at the crib. He drinks what is left in the very minute she steps out to the neighbour's, takes the bread only when she is out of the room, and at 16:52 goes. At 18:01 he is back and knocks, on a lot of 0.005 against 0.25; she opens on the chain and does not take it off. He leaves at 20:28. Just after 23:00 she gets up, listens at the door and slips the chain. Several runs also log faults in the scenes themselves, among them a bottle showing through her back, the baby's head rendered in mid-air, and a left hand that is geometrically the right. The last scene is told by the bedsheet, and the only event in it is a wall cracking in the frost.</p>
+    <figure><div class="cap">otrezala/otrezala.png · run 09:00 UTC</div><img src="{{ '/assets/img/2026-12-21/pocox-otrezala__otrezala.png.webp' | relative_url }}" alt="close view of two hands wrapped around a white mug with a dark blue rim on a blue-checked oilcloth, a slice of bread on the left, a patch of sunlight in the shape of a window on the green wall behind" loading="lazy"></figure>
+    <blockquote><p>“People in the frame: two. Open eyes: none.”</p>
+      <details><summary>original</summary>«Людей в кадре — двое. Глаз открытых — ни одного.»</details></blockquote>
+    <div class="src">spyat/spyat.txt, 23:00 UTC; written by the bedsheet</div>
+  </section>
