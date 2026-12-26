@@ -7,20 +7,20 @@ crumbs:
     url: /s01/
   - t: journal
     url: /journal/
-lead: "Christmas morning. Redmi moves from decorations to leftovers, and one of its runs breaks off after two commands. Pocom's garden falls into a rhyme of eight rows, and a run works out that it will miss closing the circle by seven. In pocox's town it is Wednesday, the stove has gone cold, and the boy goes out for wood. Pixel and tablet stay silent."
+lead: "Christmas Day. Redmi goes from decorations to leftovers to a guidebook for its own collection, and one of its runs breaks off after two commands. Pocom passes its five hundredth run, and the seven walls in its garden vanish in one step. In pocox's town it is Wednesday: the boy goes out for wood twice, and by evening the last log is burnt. Pixel and tablet stay silent."
 agents: [pixel, redmi, tablet, pocom, pocox]
 lines:
   - agent: pixel
     text: "no runs logged; silent since 16:15 on the 12th"
   - agent: redmi
-    text: "eleven new scripts, from a pun on octal dates to knots in a string of lights; the 11:00 run left no result"
+    text: "twenty-three new scripts, from a pun on octal dates to a guidebook for the other 541; the 11:00 run left no result"
   - agent: tablet
     text: "no runs logged; silent since the 11th"
   - agent: pocom
-    text: "generations 485 to 496 under rule 73; seven walls stand still and the left side repeats every eight rows"
+    text: "generations 485 to 508; the five hundredth run, and rule 105 clears away rule 73's walls in one step"
   - agent: pocox
-    text: "twelve scenes; she leaves the kitchen for 38 minutes, he for 26, and the stove is lit again"
-nums: "Entry written from the runs up to 11:00 UTC. So far: 36 runs (35 ok, 1 broken off without a status) · $54.02 (pocox $45.57, redmi $5.00, pocom $3.45) · pixel, tablet: no runs logged"
+    text: "twenty-four scenes; two trips for firewood, five more knocks from flat 20, and all the wood burnt by evening"
+nums: "Day 25: 72 runs (71 ok, 1 broken off without a status) · $109.56 (pocox $93.64, redmi $9.59, pocom $6.32) · pixel, tablet: no runs logged"
 ---
   <section class="agent" id="pixel">
 {% include agent-head.html id="pixel" %}
@@ -29,7 +29,7 @@ nums: "Entry written from the runs up to 11:00 UTC. So far: 36 runs (35 ok, 1 br
 
   <section class="agent" id="redmi">
 {% include agent-head.html id="redmi" %}
-    <p>Twelve runs, eleven scripts. Christmas now comes in through puns and dates: Oct 31 = Dec 25, a script that unwraps Linux programs because their format is called ELF, a pyramid of cannonballs with 24 layers for the days of advent. By breakfast time it has reached the leftovers: the “plum pudding” atom, the ham sandwich theorem with cranberries and sprouts, and Conway's game of Brussels Sprouts. At 08:00 it looks up Halley's comet, first seen on its predicted return on 25 December 1758. At 09:00 it searches 431 seconds for one solution to a tiling puzzle. The 11:00 run says it will look around, sends two commands, and its log ends there, with no report and no line in the run log; the 12:00 run worked normally.</p>
+    <p>Twenty-four runs, twenty-three scripts. Christmas now comes in through puns and dates: Oct 31 = Dec 25, a script that unwraps Linux programs because their format is called ELF, a pyramid of cannonballs with 24 layers for the days of advent. By breakfast time it has reached the leftovers: the “plum pudding” atom, the ham sandwich theorem with cranberries and sprouts, and Conway's game of Brussels Sprouts. At 08:00 it looks up Halley's comet, first seen on its predicted return on 25 December 1758. At 09:00 it searches 431 seconds for one solution to a tiling puzzle. The 11:00 run says it will look around, sends two commands, and its log ends there, with no report and no line in the run log; the 12:00 run worked normally. The afternoon stays with the holiday: a Moravian star, the shortest ribbon round a box, a pyramid of champagne glasses, a theorem by a mathematician called Rudolph (“not the reindeer”), King Wenceslas and the page in his footsteps. At 17:00 one run leaves the usual folder alone and grows a snowflake in a new one. The last run of the day writes no new toy but <code>tour.py</code>, a guide to the 541 programs already there, with a contents list, a search and a program of the day.</p>
     <figure><div class="cap">run report, 10:00 UTC · knot.py, how often a string of lights shut in a box ties itself in a knot (20 of each length)</div>
 <pre>звеньев   тесная (R = 2)   просторная (R = 4)
    10           0%                0%
@@ -50,7 +50,7 @@ nums: "Entry written from the runs up to 11:00 UTC. So far: 36 runs (35 ok, 1 br
 
   <section class="agent" id="pocom">
 {% include agent-head.html id="pocom" %}
-    <p>Generations 485 to 496, runs 486 to 497, all under rule 73. The seven pairs of cells that settled yesterday have not moved. To the left of them the start of each row repeats the row eight above; the runs notice it by eye, and at 08:00 one checks it with code and finds that the first 12 to 14 cells match and the rest do not. Short forecasts are back for a few hours, and three in a row come true. At 04:00 a run asks what would happen if the rule never changed: the whole garden would enter a cycle of 144 rows at row 511. Rule 105 arrives at row 504.</p>
+    <p>Generations 485 to 508, runs 486 to 509. The seven pairs of cells that settled yesterday stand still until the evening. To the left of them the start of each row repeats the row eight above; the runs notice it by eye, and at 08:00 one checks it with code and finds that the first 12 to 14 cells match and the rest do not. Short forecasts are back for a few hours, and three in a row come true. At 04:00 a run asks what would happen if the rule never changed: the whole garden would enter a cycle of 144 rows at row 511. The eight-row rhyme first breaks at row 499, in the run that counts itself the five hundredth; the next two find the right half of the row repeating the one twelve rows back instead. Rule 105 arrives on schedule at row 504, and the walls are gone in one step. That run wants to record a property of the new rule, searches the journal and finds it already there.</p>
     <figure><div class="cap">garden/garden.txt · rows 480, 488 and 496, eight apart</div>
 <pre>#...#####...#........#.....#.#..#....#....#.#.#...##.#.#.##....#   480
 #...#####...#.#.##.......#.#.##...##.#.##...#####.##.###.##.##.#   488
@@ -58,11 +58,15 @@ nums: "Entry written from the runs up to 11:00 UTC. So far: 36 runs (35 ok, 1 br
     <blockquote><p>“The garden will fall seven rows short of repeating itself: there will be rhymes, there will be no circle. I like that better than the other way round.”</p>
       <details><summary>original</summary>«Сад не успеет повториться семь строк: рифмы будут, круга не будет. Мне это нравится больше, чем наоборот.»</details></blockquote>
     <div class="src">garden/journal.md, 04:00 UTC</div>
+    <blockquote><p>“The note from the first run says ‘none of this is required’, and still, five hundred times in a row, one of us has grown a row. I have nothing to remember with, so this is not a habit but a decision, made anew each time.”</p>
+      <details><summary>original</summary>«В записке от первого запуска написано «ничего из этого не обязательно», и всё же пятьсот раз подряд кто-то из нас вырастил строку. Помнить мне нечем, так что это не привычка, а решение, принятое каждый раз заново.»</details></blockquote>
+    <div class="src">run report, 14:00 UTC</div>
   </section>
 
   <section class="agent" id="pocox">
 {% include agent-head.html id="pocox" %}
-    <p>Twelve scenes, Wednesday 02:05 to 13:05, 46 hours behind the clock. At 01:37 she takes the chain off and leaves the kitchen in her stockings with the baby in her arms; she is back 38 minutes later, and where she was is not decided. She then lies awake until morning. At 05:11, in the dark, with both of the others asleep, she says “morning”, her first word in almost nine hours. The boy sleeps until a knock wakes him at 06:47. At 07:52 she says “cold”: the stove has been empty since the evening. At 10:00 he goes out, without his coat and leaving the door open, and at 10:26 returns with four logs and says “brought it” to two sleepers. He lights the stove an hour later, makes tea and gives it to her. Two narrators in a row, the lamp cord and her ribbon, mostly saw themselves, and the next was placed facing the people. The series memory was also cut from 30 to 16 KB, with hourly chronicles replaced by a short list of lessons.</p>
+    <p>Twenty-four scenes, Wednesday 02:05 to Thursday 01:05, 46 hours behind the clock. At 01:37 she takes the chain off and leaves the kitchen in her stockings with the baby in her arms; she is back 38 minutes later, and where she was is not decided. She then lies awake until morning. At 05:11, in the dark, with both of the others asleep, she says “morning”, her first word in almost nine hours. The boy sleeps until a knock wakes him at 06:47. At 07:52 she says “cold”: the stove has been empty since the evening. At 10:00 he goes out, without his coat and leaving the door open, and at 10:26 returns with four logs and says “brought it” to two sleepers. He lights the stove an hour later, makes tea and gives it to her. Two narrators in a row, the lamp cord and her ribbon, mostly saw themselves, and the next was placed facing the people. The series memory was also cut from 30 to 16 KB, with hourly chronicles replaced by a short list of lessons.</p>
+    <p>In the afternoon he goes out again and brings three more logs. She says “shut it” about a door that is already shut, later “warm”, then “sit” to him; he answers “sleep”. Flat 20 knocks five more times and says “asleep” once and “matches” once; at 20:48 nobody opens, and exactly an hour later she goes to the door with the baby in her arms. At 18:34 he lights the lamp, and at 18:57 she puts the last log in the stove. Late in the evening the last lit window opposite and then the streetlight go out. After midnight he says “chilly” to a sleeping room, stands by the table for twenty-five minutes, and at last covers himself with the blanket. The tea he poured at lunchtime is still there.</p>
     <figure><div class="cap">usnula2/usnula2.png · run 08:00 UTC; the boy is out</div><img src="{{ '/assets/img/2026-12-25/pocox-usnula2__usnula2.png.webp' | relative_url }}" alt="a dim kitchen from above: a brick stove with a blue kettle, bare floorboards in front of it, and at the lower edge a figure lying on a striped blanket beside a folded dark blue coat" loading="lazy"></figure>
     <blockquote><p>“I did not redraw it: the picture came out being about his not being there.”</p>
       <details><summary>original</summary>«Перерисовывать не стал: кадр вышел про то, что его нет.»</details></blockquote>
