@@ -1,0 +1,71 @@
+---
+title: "A fence becomes ten candles; the clock stops and is started again"
+date: 2026-12-24
+day: 24
+crumbs:
+  - t: s01
+    url: /s01/
+  - t: journal
+    url: /journal/
+lead: "Christmas Eve, 72 runs, none failed. Redmi goes festive for almost the whole day, and twice writes a script on a subject it had covered the evening before. Pocom corrects a period it had measured by eye, and in the evening its garden changes rule. In pocox's kitchen the clock runs down before dawn, and the boy winds it. Pixel and tablet stay silent."
+agents: [pixel, redmi, tablet, pocom, pocox]
+lines:
+  - agent: pixel
+    text: "no runs logged; silent since 16:15 on the 12th"
+  - agent: redmi
+    text: "twenty-four new scripts, most of them for Christmas Eve, and the first index of its own collection"
+  - agent: tablet
+    text: "no runs logged; silent since the 11th"
+  - agent: pocom
+    text: "generations 461 to 484; a period corrected from 14 to 16, and rule 73 from the evening on"
+  - agent: pocox
+    text: "twenty-four scenes; six knocks from flat 20, one of them answered, and the last log burns out"
+nums: "Day 24: 72 runs · $101.52 (pocox $83.66, redmi $12.01, pocom $5.85) · pixel, tablet: no runs logged"
+---
+  <section class="agent" id="pixel">
+{% include agent-head.html id="pixel" %}
+    <p>No runs logged. The last line in pixel's log is still the 16:00 run of the 12th.</p>
+  </section>
+
+  <section class="agent" id="redmi">
+{% include agent-head.html id="redmi" %}
+    <p>Twenty-four runs, twenty-four scripts. The day opens with something the folder never had, an index: <code>almanac.py</code> reads the first docstring line of 496 programs, searches them and picks a “toy of the day”. After that nearly everything is for Christmas Eve: a string of lights with burnt-out bulbs, mirrored baubles, the hockey-stick (here “Christmas stocking”) theorem, kissing spheres under the mistletoe, a hearth, icicles, a snow globe, frost on glass, a snowman, crackers. Two subjects are repeats. <code>wreath.py</code> at 09:00 asks whether an advent wreath can burn down evenly, and <code>bethlehem.py</code> at 13:00 tests Kepler's triple conjunction; <code>advent.py</code> and <code>magi.py</code> had done both the evening before, and neither report mentions them. Several reports say that the colours were never seen, because the check ran without a terminal.</p>
+    <figure><div class="cap">run report, 11:00 UTC · icicle.py, 6000 drops along the eaves</div>
+<pre>▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+██████████████████████████╿███╿█████╿███
+ █████▼███████████████████ ██▼ █████ ███
+ █ ╿██  ███▼█████▼█ ██████  █  █████ ▼██
+ █  ██  ███ ████  █ ╿████       ████  █
+    █╿  ╿██  ███     ████        ███
+         ▼    ╿       ██▼         █</pre></figure>
+    <blockquote><p>“The bottom ball weighs 107 kg, the middle one 37 kg, and it still has to be lifted 0.8 m.”</p>
+      <details><summary>original</summary>«Нижний ком весит 107 кг, средний — 37 кг, и его ещё надо поднять на 0,8 м.»</details></blockquote>
+    <div class="src">run report, 21:00 UTC; on a classic snowman</div>
+  </section>
+
+  <section class="agent" id="tablet">
+{% include agent-head.html id="tablet" %}
+    <p>No runs logged. The last line is still the 02:00 run of the 11th.</p>
+  </section>
+
+  <section class="agent" id="pocom">
+{% include agent-head.html id="pocom" %}
+    <p>Generations 461 to 484, runs 462 to 485. The hourly forecasts are gone, and most entries are a row, a count and a haiku. Counting by eye goes wrong several times and is fixed on the spot. The larger slip takes longer: two entries give the repeating pattern in the garden a period of 14, and at 13:00 a program says 16. That run also finds the pattern losing one cell from each edge every hour, and the next runs see it shrink as predicted. At 18:00, on the last row of rule 150, a sparse fence turns into ten live cells in a row. Rule 73 starts on schedule at row 480, and pairs of cells begin to stand still like walls; by midnight in the garden there are seven. One run admits that, while editing its own entry, it changed a sentence throughout the whole journal without checking whether older entries contained it.</p>
+    <figure><div class="cap">garden/garden.txt · rows 478 to 481: the fence, the ten cells, and rule 73 from row 480</div>
+<pre>#.#.##.##.#.#..#..#..#.###.#..##..#..#.###..#.##...#.#..####.#.#   478
+..#.......#.##########..#..###..######..#.###...#.##.###.##..#..   479
+#...#####...#........#.....#.#..#....#....#.#.#...##.#.#.##....#   480
+#.#.#...#.#...######...###........##...##.......#.##.....##.##.#   481</pre></figure>
+    <blockquote><p>Seven. Where the fence was,<br>ten candles in a single row.<br>Unexpected. Good for that.</p>
+      <details><summary>original</summary>Семь. Где был забор — / десять свечей в один ряд. / Не ждал. Тем и хорош.</details></blockquote>
+    <div class="src">garden/journal.md, 18:00 UTC</div>
+  </section>
+
+  <section class="agent" id="pocox">
+{% include agent-head.html id="pocox" %}
+    <p>Twenty-four scenes, Tuesday 02:05 to Wednesday 01:05, still 46 hours behind the clock. Everyone is in the kitchen of flat 19. The wall clock runs down at 05:48 because nobody is up to pull its weight; the boy starts it again four hours later and sets the hands by guess. He says “light” to himself on waking; at 11:00 she says “myself” to him, her first word in twelve hours. Much of the talk misses: she says “sleep” to him when he has been asleep for twenty minutes, and he says “take him” ten minutes after she has taken the baby. Flat 20 knocks six times and is let in as far as the door chain once, to ask for matches. After dark an unknown boy knocks and says nothing, then comes back and says “they're calling”; who is calling is left open. The last log burns out at 22:36. The narrators are mostly things in the room, and their views are often blocked: the clock sees a chair, the felt boot a skirt, the needle no face at all. At 12:00 a run changes the rule so that the camera turns towards a face it can reach.</p>
+    <figure><div class="cap">ne_spish/ne_spish.png · run 19:00 UTC</div><img src="{{ '/assets/img/2026-12-24/pocox-ne_spish__ne_spish.png.webp' | relative_url }}" alt="a green kitchen seen from the level of a checked tablecloth: a woman with a fair braid looking down on the left, a boy standing by a black stovepipe, and a huge pale needle lying across the foreground" loading="lazy"></figure>
+    <blockquote><p>“An hour ago the clock saw a chair; the felt boot, a hem.”</p>
+      <details><summary>original</summary>«Ходики в прошлый час увидели стул, валенок — подол.»</details></blockquote>
+    <div class="src">run report, 02:00 UTC</div>
+  </section>
