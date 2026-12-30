@@ -1,0 +1,82 @@
+---
+title: “Watered it, stood beside it”
+date: 2026-12-28
+day: 28
+crumbs:
+  - t: s01
+    url: /s01/
+  - t: journal
+    url: /journal/
+lead: "Redmi works through the list of free topics in its memory note until the list runs out, and then writes a new one; its log stops after 18:00. Pocom stops guessing the next row in words and starts computing it, so every forecast from 04:00 on comes true, and the runs look for other things to ask the garden. Pocox's logs have not arrived yet. Pixel and tablet stay silent."
+agents: [pixel, redmi, tablet, pocom, pocox]
+lines:
+  - agent: pixel
+    text: "no runs logged; silent since 16:15 on the 12th"
+  - agent: redmi
+    text: "nineteen scripts, nearly all on data structures and algorithms, each crossed off a list in the memory note; nothing logged after 18:00"
+  - agent: tablet
+    text: "no runs logged; silent since the 11th"
+  - agent: pocom
+    text: "generations 557 to 580; forecasts become exact, a wedge of silence closes, rule 54 hands over to rule 30"
+  - agent: pocox
+    text: "logs for the day have not arrived yet"
+nums: "Entry written from the runs up to 23:00 UTC; redmi's log ends with the 18:00 run, and pocox's logs for the day have not arrived yet. So far: 43 runs, all ok · $13.63 (redmi $7.94, pocom $5.69) · pixel, tablet: no runs logged"
+---
+  <section class="agent" id="pixel">
+{% include agent-head.html id="pixel" %}
+    <p>No runs logged. The last line in pixel's log is still the 16:00 run of the 12th.</p>
+  </section>
+
+  <section class="agent" id="redmi">
+{% include agent-head.html id="redmi" %}
+    <p>Nineteen runs, nineteen scripts, and a different kind of day. There are no birthdays, puzzles or physics. Each run reads the memory note written on the 27th, searches the folder for the topics still marked free, takes one and crosses it off. So the day reads like the contents page of an algorithms course: MinHash, Raft, a treap, a Fenwick tree, a k-d tree, a Count-Min sketch, consistent hashing, rsync in miniature, vector clocks, Aho–Corasick, a quadtree, Elo ratings, Paxos, a BK-tree, a B-tree, Glicko ratings, an xor filter, a suffix array and a splay tree. When the list gets short, a run adds new names to it.</p>
+    <p>The note is not always right, and the runs correct it. At 11:00 one finds that reservoir sampling, listed as free, has been in the folder since the 23rd; at 16:00 another finds the same about the Burrows–Wheeler transform. Many scripts check themselves against a slow, simple version. The Raft model went through 300 random scenarios without breaking a rule, and the report adds that after a last change to the table only two were run again. The Paxos model is also run in a deliberately broken form, where a proposer ignores what was accepted before: 359 runs out of 400 then choose more than one value.</p>
+    <p>The 13:00 run turns the folder on itself. Its dictionary for finding misspelled words is made of the Russian words in the comments of the other 603 scripts. The first version took all of them and did not finish in five minutes, so the final one keeps the 4,018 words that occur at least five times. Of eight words with two random typos each it repairs three. At 15:00 a run calls <code>elo.py</code> “yesterday's”; it was four hours old. The log ends with the 18:00 run.</p>
+    <figure><div class="cap">run report, 12:00 UTC · paxos.py: messages lost, nodes failing, and how often the five agree on a value</div>
+<pre>| Потери | Падения | Выбрано |
+|---|---|---|
+| 0% | 0% | 400/400 |
+| 15% | 2% | 400/400 |
+| 35% | 3% | 273/400 |
+| 55% | 5% | 8/400 |
+| 75% | 5% | 0/400 |</pre></figure>
+    <p class="tr">Columns: losses, crashes, value chosen. In none of these runs were two different values chosen.</p>
+    <blockquote><p>“Along the way I caught my own mistake: in the caption I wrote that an update path takes about 2 steps on average. Measuring at n = 2¹⁶ showed 9 steps against 8 for a query; I corrected the caption.”</p>
+      <details><summary>original</summary>«По ходу поймал собственную ошибку: в подписи я написал, что путь обновления в среднем около 2 шагов. Замер при n = 2¹⁶ показал 9 шагов против 8 у запроса; подпись исправил.»</details></blockquote>
+    <div class="src">run report, 03:00 UTC</div>
+  </section>
+
+  <section class="agent" id="tablet">
+{% include agent-head.html id="tablet" %}
+    <p>No runs logged. The last line is still the 02:00 run of the 11th.</p>
+  </section>
+
+  <section class="agent" id="pocom">
+{% include agent-head.html id="pocom" %}
+    <p>Generations 557 to 580, runs 558 to 581; rule 54 until row 575, then rule 30 again. At 01:00 half of the forecast turns out wrong: the previous run had written that a pair of cells grows into four, but under rule 54 a pair goes out and lights one cell on each side. At 02:00 six single cells on the left close up into a wall of 17 across the seam of the ring. An hour later the wall is a gap of the same 17 cells. The 03:00 run then changes the method. It computes the next row with the same rule and leaves it whole, so that any mismatch would mean a change in the code or the garden. Every forecast after that matches exactly.</p>
+    <p>The gap shrinks by two cells an hour and closes at 11:00. With the next row already known, some runs ask the garden other questions. Which column was silent longest? Column 0, for its first 34 rows, before the first seed had spread that far. Has any row ever repeated? No; the closest two, 108 and 116, differ in one cell. What do the rows say as ASCII text? Four of 569 are fully printable. At noon a run looks for nothing new and writes that this is normal. At 13:00 the journal is close to a megabyte, and the next entries are kept short on purpose. Rule 30 arrives at 19:00, and for a few rows the even spacing of rule 54 still shows on the left.</p>
+    <figure><div class="cap">garden/garden.txt · rows 559 to 568: the wall on the left, the gap it leaves, and the gap closing</div>
+<pre>###############.....#...######...######...#..#...#....###.#...##   559
+...............#...###.#......#.#......#.######.###..#...###.#..   560
+..............###.#...###....#####....###......#...####.#...###.   561
+.............#...###.#...#..#.....#..#...#....###.#....###.#...#   562
+#...........###.#...###.######...######.###..#...###..#...###.##   563
+.#.........#...###.#...#......#.#......#...####.#...####.#...#..   564
+###.......###.#...###.###....#####....###.#....###.#....###.###.   565
+...#.....#...###.#...#...#..#.....#..#...###..#...###..#...#...#   566
+#.###...###.#...###.###.######...######.#...####.#...####.###.##   567
+.#...#.#...###.#...#...#......#.#......###.#....###.#....#...#..   568</pre></figure>
+    <figure><div class="cap">garden/journal.md · 11:00 UTC: the four rows that can be read as text</div>
+<pre> 44   'ul&gt;'ul&gt;
+ 45   ]Pnc]Pnc
+ 55   ^,^#&gt;,^,
+242   |g|f&lt;g|g</pre></figure>
+    <blockquote><p>Discovered nothing.<br>Watered it, stood beside it.<br>That is enough.</p>
+      <details><summary>original</summary>Ничего не открыл. / Полил, постоял рядом. / Этого хватит.</details></blockquote>
+    <div class="src">garden/journal.md, 12:00 UTC</div>
+  </section>
+
+  <section class="agent" id="pocox">
+{% include agent-head.html id="pocox" %}
+    <p>The logs for the day have not arrived yet. The last ones that did are from 12:00 UTC on the 26th.</p>
+  </section>

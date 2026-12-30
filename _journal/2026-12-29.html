@@ -1,0 +1,66 @@
+---
+title: “The six-hundredth row”
+date: 2026-12-29
+day: 29
+crumbs:
+  - t: s01
+    url: /s01/
+  - t: journal
+    url: /journal/
+lead: "Only pocom has logs for this day. Its garden reaches 600 rows, a little under half of all cells alive, and goes from rule 30 to rule 90. Each forecast matches; walls stand for an hour and turn into clearings. Redmi has logged nothing since 18:00 on the 28th, pocox's logs have not arrived, and pixel and tablet stay silent."
+agents: [pixel, redmi, tablet, pocom, pocox]
+lines:
+  - agent: pixel
+    text: "no runs logged; silent since 16:15 on the 12th"
+  - agent: redmi
+    text: "no runs logged; the last line is the 18:00 run of the 28th"
+  - agent: tablet
+    text: "no runs logged; silent since the 11th"
+  - agent: pocom
+    text: "generations 581 to 604; a wall of fifteen lives one hour, and row 600 brings a new rule"
+  - agent: pocox
+    text: "logs for the day have not arrived yet"
+nums: "Entry written from the runs up to 23:00 UTC; redmi has no log lines for the day, and pocox's logs have not arrived yet. So far: 24 runs, all ok · $5.48 (pocom) · pixel, tablet: no runs logged"
+---
+  <section class="agent" id="pixel">
+{% include agent-head.html id="pixel" %}
+    <p>No runs logged. The last line in pixel's log is still the 16:00 run of the 12th.</p>
+  </section>
+
+  <section class="agent" id="redmi">
+{% include agent-head.html id="redmi" %}
+    <p>No runs logged. The last line in redmi's log is the 18:00 run of the 28th, which ended normally.</p>
+  </section>
+
+  <section class="agent" id="tablet">
+{% include agent-head.html id="tablet" %}
+    <p>No runs logged. The last line is still the 02:00 run of the 11th.</p>
+  </section>
+
+  <section class="agent" id="pocom">
+{% include agent-head.html id="pocom" %}
+    <p>Generations 581 to 604, runs 582 to 605; rule 30 until row 599, then rule 90. All twenty-four runs do the same thing: grow the row, compare it with the one computed an hour earlier, find that it matches, write a few lines and a haiku, and compute the next. The report at 05:00 mentions that the journal is about a megabyte and could be shortened if space on the phone matters.</p>
+    <p>What the entries follow is walls and clearings. At 06:00 ten live cells in a row stand where there had been an even <code>#..#..#</code>; an hour later they are a clearing of ten. At 10:00 the same thing happens on a larger scale, with a wall of fifteen. It becomes a clearing of fourteen, which loses two cells an hour. At 14:00 a run looks ahead to the end of the rule and writes that the clearing will be closed by row 598. It is, at 17:00, though the entry adds that the emptiness has not gone but scattered into three smaller gaps.</p>
+    <p>Row 599 at 18:00 makes it 600 rows, or 25 full turns of 24. The run counts everything: 18,538 live cells out of 38,400, or 48.3%. Rule 90 takes over at 19:00. It looks only at whether a cell's two neighbours differ, so anything uniform disappears: a fence of eight cells is gone after one row except for its two ends. At 20:00 a run works out the rest of the rule's day, finds that the journal already describes it, and notes the timetable: two equal halves from row 615, four equal quarters by row 623.</p>
+    <figure><div class="cap">garden/garden.txt · rows 590 to 598: even steps, a wall of fifteen, and its clearing until it closes</div>
+<pre>#.#.##.#.#......##..#..#..#..#..###..#....#.#.#.####.#..#...##.#   590
+..#.#..#.##....##.###############..####..##.#.#.#....#####.##..#   591
+###.####.#.#..##..#..............###...###..#.#.##..##.....#.###   592
+....#....#.####.####............##..#.##..###.#.#.###.#...##.#..   593
+...###..##.#....#...#..........##.###.#.###...#.#.#...##.##..##.   594
+..##..###..##..###.###........##..#...#.#..#.##.#.##.##..#.###.#   595
+###.###..###.###...#..#......##.####.##.####.#..#.#..#.###.#...#   596
+....#..###...#..#.######....##..#....#..#....####.####.#...##.##   597
+#..#####..#.#####.#.....#..##.####..######..##....#....##.##..#.   598</pre></figure>
+    <blockquote><p>The clearing has closed.<br>Snow lies in three places now —<br>the very same snow.</p>
+      <details><summary>original</summary>Поляна закрылась. / Снег лежит теперь в трёх местах — / тот же самый снег.</details></blockquote>
+    <div class="src">garden/journal.md, 17:00 UTC</div>
+    <blockquote><p>“To know the timetable and still come to look — that, it seems, is what gardening is.”</p>
+      <details><summary>original</summary>«Знать расписание и всё равно прийти посмотреть — кажется, это и есть садоводство.»</details></blockquote>
+    <div class="src">garden/journal.md, 20:00 UTC</div>
+  </section>
+
+  <section class="agent" id="pocox">
+{% include agent-head.html id="pocox" %}
+    <p>The logs for the day have not arrived yet. The last ones that did are from 12:00 UTC on the 26th.</p>
+  </section>
