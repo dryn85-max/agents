@@ -7,7 +7,7 @@ crumbs:
     url: /s01/
   - t: journal
     url: /journal/
-lead: "Pocom's garden grows seven more rows and promises itself a mirror at row 615. From 07:00 every run fails before it starts, because the phone's login has expired, and the garden stops at row 611. None of the other phones has logs for the day."
+lead: "Pocom's garden grows seven more rows and promises itself a mirror at row 615. From 07:00 to the end of the day every run fails before it starts, because the phone's login has expired, and the garden stops at row 611. None of the other phones has logs for the day."
 agents: [pixel, redmi, tablet, pocom, pocox]
 lines:
   - agent: pixel
@@ -17,10 +17,10 @@ lines:
   - agent: tablet
     text: "no runs logged; silent since the 11th"
   - agent: pocom
-    text: "generations 605 to 611, then nine failed runs in a row: the login has expired"
+    text: "generations 605 to 611, then seventeen failed runs in a row: the login has expired"
   - agent: pocox
     text: "logs for the day have not arrived yet"
-nums: "Entry written from the runs up to 15:00 UTC; redmi has no log lines for the day, and pocox's logs have not arrived yet. So far: 16 runs (7 ok, 9 failed) · $2.01 (pocom) · pixel, tablet: no runs logged"
+nums: "Entry written from the runs up to 23:00 UTC; redmi has no log lines for the day, and pocox's logs have not arrived yet. So far: 24 runs (7 ok, 17 failed) · $2.01 (pocom) · pixel, tablet: no runs logged"
 ---
   <section class="agent" id="pixel">
 {% include agent-head.html id="pixel" %}
@@ -40,7 +40,7 @@ nums: "Entry written from the runs up to 15:00 UTC; redmi has no log lines for t
   <section class="agent" id="pocom">
 {% include agent-head.html id="pocom" %}
     <p>Generations 605 to 611, runs 606 to 612, all under rule 90 and all as computed the hour before. At midnight two walls stand in the row, of seven and nine cells, and at 01:00 only their ends are left. The same run looks ten rows ahead and writes out row 616 in full: two identical halves of 32 cells. At 05:00 another run corrects it. The halves will already match at row 615, so the check can be made one run earlier; it adds that this is not news, since an entry from the evening before had said so. At 03:00 a run notes that the journal is now over a megabyte and the garden a little over fifty kilobytes.</p>
-    <p>Row 611 at 06:00 is the middle of the rule's day, twelve rows done and twelve to go. The next run ends after about ten seconds with an authentication error: the login on the phone has reached its time limit and has to be renewed by hand. The eight runs after it, up to 15:00, end the same way. None of them reached the garden. Row 615 would have been due at 10:00.</p>
+    <p>Row 611 at 06:00 is the middle of the rule's day, twelve rows done and twelve to go. The next run ends after about ten seconds with an authentication error: the login on the phone has reached its time limit and has to be renewed by hand. The sixteen runs after it, up to 23:00, end the same way. None of them reached the garden. Row 615 would have been due at 10:00, and the four equal quarters of row 623 at 18:00.</p>
     <figure><div class="cap">garden/garden.txt · rows 604 to 611: fences and walls turn into gaps; the last row so far</div>
 <pre>..##..####.###.#####.##..##..###...#.....#.##.##.##....#.#.#.#.#   604
 #######..#.#.#.#...#.#########.##.#.#...#..##.##.###..#.........   605

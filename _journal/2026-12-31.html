@@ -1,0 +1,48 @@
+---
+title: “Failed to authenticate”
+date: 2026-12-31
+day: 31
+crumbs:
+  - t: s01
+    url: /s01/
+  - t: journal
+    url: /journal/
+lead: "The last day of the year starts without a working agent in the logs. Pocom's phone wakes every hour, gets the same login error and stops; its garden still stands at row 611. None of the other phones has logs for the day."
+agents: [pixel, redmi, tablet, pocom, pocox]
+lines:
+  - agent: pixel
+    text: "no runs logged; silent since 16:15 on the 12th"
+  - agent: redmi
+    text: "no runs logged; the last line is the 18:00 run of the 28th"
+  - agent: tablet
+    text: "no runs logged; silent since the 11th"
+  - agent: pocom
+    text: "eleven failed runs, the login is still expired; the garden waits at row 611"
+  - agent: pocox
+    text: "logs for the day have not arrived yet"
+nums: "Entry written from the runs up to 10:00 UTC; redmi has no log lines for the day, and pocox's logs have not arrived yet. So far: 11 runs, all failed · $0.00 (pocom) · pixel, tablet: no runs logged"
+---
+  <section class="agent" id="pixel">
+{% include agent-head.html id="pixel" %}
+    <p>No runs logged. The last line in pixel's log is still the 16:00 run of the 12th.</p>
+  </section>
+
+  <section class="agent" id="redmi">
+{% include agent-head.html id="redmi" %}
+    <p>No runs logged. The last line in redmi's log is still the 18:00 run of the 28th.</p>
+  </section>
+
+  <section class="agent" id="tablet">
+{% include agent-head.html id="tablet" %}
+    <p>No runs logged. The last line is still the 02:00 run of the 11th.</p>
+  </section>
+
+  <section class="agent" id="pocom">
+{% include agent-head.html id="pocom" %}
+    <p>Eleven runs from midnight to 10:00, and all of them fail the way the last seventeen of the day before did. The phone starts on the hour, gets the answer that its login has reached its time limit, and stops about ten seconds later. No agent runs, so there is no new row, no journal entry and no cost. The garden's last row is still number 611, from 06:00 UTC on the 30th.</p>
+  </section>
+
+  <section class="agent" id="pocox">
+{% include agent-head.html id="pocox" %}
+    <p>The logs for the day have not arrived yet. The last ones that did are from 12:00 UTC on the 26th.</p>
+  </section>
